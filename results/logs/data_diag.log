@@ -1,0 +1,7 @@
+diagnostic: 3 runs
+K010_s0.010 seed 3 r0: init [0.5, 1.0, 1.5] -> delta 3.15e-03 (C 1.9e-03) rms 5.01e-03 mu 0.80056 tau [0.4516, 1.174, 1.7522] accepted True
+K010_s0.010 seed 3 r1: init [0.454, 1.003, 1.445] -> delta 6.77e-01 (C 6.8e-01) rms 1.39e-01 mu 0.69116 tau [0.4552, 1.0873, 1.4692] accepted False
+K010_s0.010 seed 2 r0: init [0.5, 1.0, 1.5] -> delta 4.92e-02 (C 4.9e-02) rms 7.92e-02 mu 0.74058 tau [0.4498, 1.119, 1.6027] accepted False
+K010_s0.010 seed 2 r1: init [0.571, 0.989, 1.473] -> delta 4.98e-02 (C 5.0e-02) rms 7.92e-02 mu 0.74043 tau [0.4499, 1.1189, 1.6025] accepted False
+K010_s0.010 seed 0 r0: init [0.5, 1.0, 1.5] -> delta 4.32e-03 (C 4.3e-03) rms 6.74e-03 mu 0.79892 tau [0.4526, 1.1747, 1.7497] accepted True
+K010_s0.010 seed 0 r1: init [0.522, 0.923, 1.522] -> delta 4.33e-03 (C 4.3e-03) rms 6.72e-03 mu 0.79887 tau [0.4526, 1.1747, 1.7496] accepted True

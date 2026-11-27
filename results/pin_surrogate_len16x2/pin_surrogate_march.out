@@ -1,0 +1,14 @@
+22:19:46 exp_pin_surrogate: mu_k in (0.295, 0.305), 11 training values, 80346 parameters; march {'n_adam': 3000, 'n_lbfgs': 2000}, joint 0
+22:21:03 march 1/9: guard vanishes inside the guess for 11 values, loss 2.565e-06; tau_1 at mu_k = lo, mid, hi: [0.461  0.4609 0.4611] [77 s]
+22:21:55 march 2/9: guard vanishes inside the guess for 0 values, loss 1.329e-05; tau_2 at mu_k = lo, mid, hi: [0.4772 0.4771 0.4773] [52 s]
+22:23:12 march 3/9: guard vanishes inside the guess for 11 values, loss 1.601e-06; tau_3 at mu_k = lo, mid, hi: [0.7431 0.7349 0.7258] [78 s]
+22:24:04 march 4/9: guard vanishes inside the guess for 0 values, loss 1.461e-05; tau_4 at mu_k = lo, mid, hi: [0.7592 0.7511 0.742 ] [52 s]
+22:25:27 march 5/9: guard vanishes inside the guess for 11 values, loss 1.916e-06; tau_5 at mu_k = lo, mid, hi: [1.0254 1.0088 0.9908] [83 s]
+22:26:18 march 6/9: guard vanishes inside the guess for 0 values, loss 1.592e-04; tau_6 at mu_k = lo, mid, hi: [1.0416 1.025  1.007 ] [51 s]
+22:27:36 march 7/9: guard vanishes inside the guess for 11 values, loss 1.757e-05; tau_7 at mu_k = lo, mid, hi: [1.3062 1.2833 1.2549] [78 s]
+22:28:52 march 8/9: guard vanishes inside the guess for 11 values, loss 3.338e-04; tau_8 at mu_k = lo, mid, hi: [1.3136 1.2917 1.2646] [76 s]
+22:29:23 march 9/9: guard vanishes inside the guess for 0 values, loss 9.751e-02; tau_8 at mu_k = lo, mid, hi: [1.3136 1.2917 1.2646] [31 s]
+22:29:26 after the march, mu_k = 0.295: delta 5.853e-03 (flow 5.9e-03, jump 3.7e-04, guard 3.2e-05, C 2.4e-05), tau_err 0.0020459090296900406, rel L2 y 3.11e-02 v 2.88e-01
+22:29:26 after the march, mu_k = 0.3: delta 9.507e-03 (flow 9.5e-03, jump 5.4e-04, guard 5.9e-05, C 8.0e-06), tau_err 0.0010278229554108176, rel L2 y 1.90e-02 v 1.50e-01
+22:29:26 after the march, mu_k = 0.305: delta 3.356e-02 (flow 3.4e-02, jump 1.2e-03, guard 5.5e-05, C 2.4e-05), tau_err 0.0015089557009821952, rel L2 y 2.64e-02 v 2.19e-01
+22:29:59 report (final): on the training range delta 5.81e-03 to 6.93e-02 (12/21 below the tolerance), tau_err max 0.0020459090296893745, median 0.0008694745738542231, rel L2 y max 0.03114828982077855, v max 0.2883577466950302; query 27 ms

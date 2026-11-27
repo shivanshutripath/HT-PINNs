@@ -1,0 +1,11 @@
+\begin{tabular}{cccccccc}
+\toprule
+ & & & & & & \multicolumn{2}{c}{On the training range $[0.76,0.87]$} \\
+\cmidrule(lr){7-8}
+Width & $N_\mu$ & Parameters & Adam / L-BFGS iterations & Training loss & Training time [s] & Maximum defect $\delta_\mu$ & Maximum $\tau_j$ error [s] \\
+\midrule
+64 & 23 & 35820 & 15000 / 5000 & $7.8\times 10^{-2}$ & 1183 & $1.0\times 10^{-2}$ & $1.2\times 10^{-2}$ \\
+64 & 23 & 35820 & 15000 / 10000 & $2.9\times 10^{-2}$ & 1449 & $5.4\times 10^{-3}$ & $6.6\times 10^{-3}$ \\
+64 & 23 & 35820 & 15000 / 15000$^\ast$ & $1.9\times 10^{-2}$ & 1685 & $5.0\times 10^{-3}$ & $6.2\times 10^{-3}$ \\
+\bottomrule
+\end{tabular}

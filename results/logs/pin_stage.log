@@ -1,0 +1,6 @@
+N2 = 6000, noise realization 1: delta 8.4721e-03 (after the first stage 2.334e-02), misfit/noise 0.989, mu (0.45148, 0.30005) ACCEPT [550 s]
+N2 = 6000, noise realization 2: delta 1.0117e-02 (after the first stage 2.569e-02), misfit/noise 1.004, mu (0.45142, 0.30001) reject [549 s]
+N2 = 6000, noise realization 3: delta 8.6759e-03 (after the first stage 2.317e-02), misfit/noise 1.012, mu (0.45154, 0.30009) ACCEPT [551 s]
+N2 = 6000, noise realization 4: delta 9.2391e-03 (after the first stage 2.453e-02), misfit/noise 0.979, mu (0.45149, 0.30022) ACCEPT [546 s]
+N2 = 6000, noise realization 5: delta 6.5305e-03 (after the first stage 3.416e-02), misfit/noise 1.010, mu (0.45150, 0.29999) ACCEPT [547 s]
+accepted 4 of 5; delta 6.531e-03 to 1.012e-02

@@ -1,0 +1,13 @@
+[19:37:27] data: seed 0, K = 40, noise 0.05 m; tau* = [0.451524, 1.173961, 1.751912]
+[19:37:27] evaluating
+[19:37:27] compliant ODE k=10000 at mu*: rel L2 q 1.405e-01 v 6.668e-01, onsets [0.45152, 1.20075, 1.80144], rms 1.55 noise; output-error fit mu 0.77719 rms 1.20
+[19:37:27] compliant ODE k=1000 at mu*: rel L2 q 3.884e-01 v 1.088e+00, onsets [0.45152, 1.26142, 1.9142], rms 4.22 noise; output-error fit mu 0.72519 rms 3.52
+[19:37:28] compliant_k1e4_w64d3_lf1e4: rms 3.15 noise, mu 0.50143, onsets 0 (max err None), rel L2 q 4.652e-01 v 2.389e+00, int|e| 1.153e+01, q_min 0.0000
+[19:37:28] compliant_k1e4_w64d3_lf1e2: rms 3.58 noise, mu 0.50247, onsets 0 (max err None), rel L2 q 5.536e-01 v 2.658e+00, int|e| 1.395e+01, q_min 0.0000
+[19:37:29] compliant_k1e4_w64d3_lf1e0: rms 2.19 noise, mu 0.50046, onsets 0 (max err None), rel L2 q 2.703e-01 v 2.504e+00, int|e| 1.372e+01, q_min 0.0000
+[19:37:29] compliant_k1e3_w64d3_lf1e0: rms 2.65 noise, mu 0.50068, onsets 0 (max err None), rel L2 q 3.915e-01 v 2.510e+00, int|e| 1.363e+01, q_min 0.0000
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+[19:37:30] done: /Users/shivanshutripathi/Dyassembly_robotics_LCSS_new/code/results/baselines.json; total 2s

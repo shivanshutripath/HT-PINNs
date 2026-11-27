@@ -1,0 +1,29 @@
+03:55:53 pre-training the J = 9 spurious candidate
+/Users/shivanshutripathi/Disassembly_Journal_New_2/code/exp_inequalities.py:64: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)
+  out = dict(J=model.J, loss=hist["total"][-1] if hist else float(model.loss()[0]),
+03:56:12   start: loss 1.862e-03 terms {'data': 0.0, 'flow': 0.0, 'init': 0.0, 'jump': 1.75705e-07, 'guard': 1.0473e-08} | init 2.68e-14 flow 1.15e-12 jump 2.03e-04 guard 4.43e-05 C 3.82e-05 D 4.11e+00 delta 4.11e+00 rms 3.41e-14
+03:56:12   pretrain stats: 1.96e+03 after Adam; after Adam loss 1.600e+08; lstsq res 8.9e-11; fit err value 3.2e-13 d/dt 4.0e-10
+03:56:59   J=9 no_penalty: loss 6.173e+02 (start 1.862e-03) mu 0.923129 rms 2.97e-03 | init 2.00e-02 flow 3.50e-01 jump 6.43e-02 guard 5.37e-03 C 4.29e-03 D 3.99e+00 delta 3.99e+00 rms 2.97e-03 | accepted False (without D: False)  [47s]
+03:56:59      tau [0.451592, 0.451604, 0.451615, 1.173932, 1.173944, 1.173955, 1.751804, 1.751815, 1.751827]
+03:56:59   J=9 no_penalty_lbfgs_only: loss 1.798e-03 (start 1.862e-03) mu 0.928318 rms 7.25e-06 | init 3.84e-07 flow 4.16e-05 jump 1.94e-04 guard 4.11e-05 C 3.82e-05 D 4.11e+00 delta 4.11e+00 rms 7.25e-06 | accepted False (without D: True)  [0s]
+03:56:59      tau [0.451514, 0.451524, 0.451534, 1.173951, 1.173961, 1.173971, 1.751902, 1.751912, 1.751922]
+03:57:55   J=9 penalty: loss 1.373e+05 (start 3.465e+05) mu 0.975198 rms 1.38e-02 | init 4.64e-01 flow 4.31e+00 jump 9.76e-01 guard 8.93e-02 C 8.51e-03 D 2.20e+00 delta 4.31e+00 rms 1.38e-02 | accepted False (without D: False)  [56s]
+03:57:55      tau [0.450125, 0.450136, 0.450148, 1.172905, 1.172916, 1.172928, 1.750657, 1.750668, 1.75068]
+03:58:27   J=9 penalty_lbfgs_only: loss 1.878e+05 (start 3.465e+05) mu 0.928318 rms 1.13e-02 | init 2.66e-01 flow 2.72e+00 jump 1.81e+00 guard 4.74e-02 C 2.46e-02 D 2.15e+00 delta 2.72e+00 rms 1.13e-02 | accepted False (without D: False)  [31s]
+03:58:27      tau [0.451553, 0.451563, 0.451573, 1.173919, 1.173929, 1.17394, 1.751851, 1.751861, 1.751871]
+03:58:53   J=3 noise-free: loss 1.828e-02 mu 0.800004 | init 3.69e-05 flow 2.17e-03 jump 2.31e-05 guard 2.78e-05 C 2.78e-05 D 0.00e+00 delta 2.17e-03 rms 2.85e-05 | tau_err 8.5e-06
+03:58:53 (iii) forward problem with the one-sided penalties
+03:59:02 [fwdpen] J=0: loss 5.985e-01  delta 9.05e+00 (init 3.6e-04 flow 9.1e+00 jump 0.0e+00 guard 0.0e+00 C 0.0e+00 D 0.0e+00) tau []  [9s]
+03:59:18 [fwdpen] J=1: loss 4.907e+03  delta 2.10e+00 (init 3.4e-01 flow 7.3e-01 jump 1.8e-01 guard 2.2e-01 C 2.1e+00 D 0.0e+00) tau [0.6152]  [15s]
+03:59:36 [fwdpen] J=2: loss 8.320e+01  delta 4.47e-01 (init 3.5e-02 flow 9.3e-02 jump 3.1e-02 guard 1.6e-02 C 4.5e-01 D 0.0e+00) tau [0.4662, 1.2386]  [18s]
+03:59:56 [fwdpen] J=3: loss 9.740e-03  delta 1.42e-03 (init 2.2e-05 flow 1.4e-03 jump 8.3e-06 guard 4.4e-06 C 6.5e-06 D 0.0e+00) tau [0.4515, 1.174, 1.7519]  [20s]
+04:00:20 [fwdpen] J=4: loss 4.620e+01  delta 1.13e-01 (init 2.1e-02 flow 1.1e-01 jump 2.5e-02 guard 1.1e-02 C 2.4e-02 D 0.0e+00) tau [0.4423, 1.123, 1.6243, 1.9952]  [24s]
+04:00:47 [fwdpen] J=5: loss 1.111e+02  delta 1.73e-01 (init 2.2e-02 flow 1.7e-01 jump 3.7e-02 guard 2.9e-02 C 3.9e-02 D 1.2e-03) tau [0.4417, 1.1131, 1.5869, 1.8901, 1.9927]  [27s]
+04:01:17 [fwdpen] J=6: loss 1.134e+02  delta 1.91e-01 (init 2.2e-02 flow 1.9e-01 jump 3.9e-02 guard 2.1e-02 C 4.4e-02 D 2.5e-03) tau [0.4407, 1.1095, 1.579, 1.8719, 1.9675, 1.98]  [30s]
+04:01:17 (iv) inverse problem J = 3, noise 0.05, seed 0: with and without the penalties
+04:01:42   no_penalty: loss 1.2643e+00 mu 0.801512 (err 1.5e-03) tau_err 3.62e-03 traj_err 4.95e-02 rms/noise 1.120 | init 1.06e-04 flow 1.43e-03 jump 1.56e-04 guard 2.67e-04 C 0.00e+00 D 0.00e+00 delta 1.43e-03 rms 5.60e-02 accepted True
+04:02:13   penalty: loss 1.2620e+00 mu 0.801948 (err 1.9e-03) tau_err 4.65e-03 traj_err 6.34e-02 rms/noise 1.120 | init 1.46e-04 flow 1.39e-03 jump 1.52e-04 guard 2.07e-04 C 0.00e+00 D 0.00e+00 delta 1.39e-03 rms 5.60e-02 accepted True
+04:02:13 wrote table_spurious.tex
+04:02:13 wrote table_penalty_forward.tex
+04:02:13 total 379s

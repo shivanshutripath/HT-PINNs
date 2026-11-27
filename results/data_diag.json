@@ -1,0 +1,171 @@
+{
+ "environment": {
+  "python": "3.13.2",
+  "numpy": "2.4.3",
+  "torch": "2.9.1",
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ },
+ "settings": {
+  "g": 9.81,
+  "q0": 1.0,
+  "v0": 0.0,
+  "mu_star": 0.8,
+  "T": 2.0,
+  "mu_box": [
+   [
+    0.3,
+    1.0
+   ]
+  ],
+  "K_list": [
+   10,
+   20,
+   40,
+   80,
+   160
+  ],
+  "noise_K": 0.05,
+  "noise_list": [
+   0.0,
+   0.01,
+   0.02,
+   0.1
+  ],
+  "K_noise": 40,
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "width": 32,
+  "depth": 2,
+  "act": "tanh",
+  "n_colloc": 64,
+  "weights": {
+   "0.000": {
+    "data": 1000000.0,
+    "flow": 10000.0,
+    "jump": 10000.0,
+    "guard": 10000.0,
+    "init": 10000.0
+   },
+   "0.010": {
+    "data": 10000.0,
+    "flow": 10000.0,
+    "jump": 10000.0,
+    "guard": 10000.0,
+    "init": 10000.0
+   },
+   "0.020": {
+    "data": 2500.0,
+    "flow": 10000.0,
+    "jump": 10000.0,
+    "guard": 10000.0,
+    "init": 10000.0
+   },
+   "0.050": {
+    "data": 399.99999999999994,
+    "flow": 10000.0,
+    "jump": 10000.0,
+    "guard": 10000.0,
+    "init": 10000.0
+   },
+   "0.100": {
+    "data": 99.99999999999999,
+    "flow": 10000.0,
+    "jump": 10000.0,
+    "guard": 10000.0,
+    "init": 10000.0
+   }
+  },
+  "train": {
+   "n_adam": 3000,
+   "lr": 0.005,
+   "lr_final": 0.0001,
+   "n_lbfgs": 2000,
+   "n_lbfgs_fixed": 1000
+  },
+  "mu_init": 0.5,
+  "J_max": 6,
+  "delta_tol": 0.01,
+  "kappa": 1.5,
+  "rms_floor": 0.002,
+  "alg_seed": "1000*seed",
+  "data": "ball_data(reference(), K, noise, seed), uniform random times",
+  "ls": {
+   "grid": 1401,
+   "refine": "scipy minimize_scalar bounded on the grid cell, xatol 1e-12",
+   "model": "exact event-driven solution, height clamped at 0 after a Zeno time"
+  },
+  "reference": {
+   "J": 3,
+   "taus": [
+    0.4515236409857309,
+    1.1739614665629003,
+    1.7519117270246358
+   ]
+  }
+ },
+ "description": "The J = 3 candidate of the runs without the correct structure, trained again with the fallback initial jump times spread over [0, T] instead of [0, t_K]; same network seed as Algorithm 1; no information about the exact solution",
+ "runs": [
+  {
+   "setting": {
+    "name": "K010_s0.050",
+    "group": "K",
+    "K": 10,
+    "noise": 0.05
+   },
+   "seed": 2,
+   "candidates": [
+    {
+     "seed": 5000,
+     "tau_init": [
+      0.5,
+      1.0,
+      1.5
+     ],
+     "tau_init_algorithm1": [
+      0.40711287029714016,
+      0.8142257405942803,
+      1.2213386108914204
+     ],
+     "defect": {
+      "init": 0.0004598202920960023,
+      "flow": 0.0031296649937412333,
+      "jump": 0.0022283684143443346,
+      "guard": 0.0021817947817616146,
+      "C": 0.8791667517375058,
+      "D": 0.0,
+      "delta": 0.8791667517375058,
+      "rms": 0.14574131092528816
+     },
+     "accepted": false,
+     "mu": [
+      0.6556240672061562
+     ],
+     "tau": [
+      0.45111324540558706,
+      1.042844194843709,
+      1.4301931124196092
+     ],
+     "errors": {
+      "rel_L2_q": 0.6328128759376361,
+      "rel_L2_v": 1.0301958242921831,
+      "mu": [
+       0.6556240672061562
+      ],
+      "mu_err": 0.14437593279384386,
+      "J": 3,
+      "tau_err": 0.3217186146050266,
+      "traj_err": 4.333026609995614,
+      "traj_err_ext": 4.360942679605412
+     },
+     "seconds": 29.425781166995876
+    }
+   ]
+  }
+ ]
+}

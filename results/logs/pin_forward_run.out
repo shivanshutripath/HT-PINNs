@@ -1,0 +1,17 @@
+21:54:22 exp_pin_forward: 14 trainings (0 done), 6 workers; mu = (0.45, 0.3), T1 = 0.01 s, T2 = 0.1 s, N2 = 12000, fix_tau = True, march = True, joint = t2
+21:55:19 [1/14] J=0 S: loss 4.613e-06 delta 9.787e-01 (stage 1 9.79e-01; flow 2.8e-04, jump 0.0e+00, guard 0.0e+00, C 9.8e-01, D 0.0e+00) tau_err None relL2 y 1.65e+00 v 1.00e+00 reject [55 s]
+21:56:12 [2/14] J=1 SK: loss 5.104e+00 delta 3.747e-01 (stage 1 7.09e-01; flow 3.7e-01, jump 2.0e-04, guard 5.1e-05, C 1.1e-01, D 0.0e+00) tau_err None relL2 y 2.90e-01 v 9.78e-01 reject [108 s]
+21:57:07 [3/14] J=2 SKR: loss 6.550e+00 delta 4.550e-01 (stage 1 8.75e-01; flow 4.5e-01, jump 2.1e-03, guard 3.0e-04, C 3.0e-04, D 0.0e+00) tau_err None relL2 y 2.13e-01 v 1.05e+00 reject [163 s]
+21:57:13 [4/14] J=2 SKS: loss 2.645e-04 delta 6.956e-01 (stage 1 6.95e-01; flow 2.9e-04, jump 6.2e-07, guard 9.6e-07, C 7.0e-01, D 0.0e+00) tau_err None relL2 y 1.09e+00 v 9.59e-01 reject [170 s]
+21:58:40 [5/14] J=3 SKSK: loss 3.026e-01 delta 2.694e-01 (stage 1 4.91e-01; flow 2.7e-01, jump 1.1e-04, guard 3.7e-05, C 1.2e-01, D 0.0e+00) tau_err None relL2 y 2.72e-01 v 9.66e-01 reject [256 s]
+21:59:33 [6/14] J=4 SKSKS: loss 8.589e-04 delta 4.173e-01 (stage 1 4.17e-01; flow 1.1e-03, jump 5.8e-06, guard 3.6e-06, C 4.2e-01, D 0.0e+00) tau_err None relL2 y 6.41e-01 v 9.15e-01 reject [309 s]
+22:00:40 [7/14] J=4 SKSKR: loss 1.259e+03 delta 4.460e+00 (stage 1 1.26e+00; flow 1.3e+00, jump 1.8e-01, guard 2.6e-01, C 2.2e-01, D 4.5e+00) tau_err None relL2 y 6.93e-01 v 4.59e+00 reject [321 s]
+22:03:17 [8/14] J=5 SKSKSK: loss 1.868e-01 delta 2.040e-01 (stage 1 3.55e-01; flow 2.0e-01, jump 1.1e-04, guard 1.0e-04, C 1.1e-01, D 0.0e+00) tau_err None relL2 y 2.49e-01 v 8.98e-01 reject [425 s]
+22:05:33 [9/14] J=6 SKSKSKS: loss 6.878e-04 delta 1.389e-01 (stage 1 1.39e-01; flow 1.2e-03, jump 1.9e-06, guard 2.0e-06, C 1.4e-01, D 0.0e+00) tau_err None relL2 y 3.42e-01 v 8.71e-01 reject [507 s]
+22:05:47 [10/14] J=6 SKSKSKR: loss 9.771e+01 delta 1.318e+00 (stage 1 3.41e-01; flow 5.9e-01, jump 4.2e-02, guard 5.8e-02, C 6.6e-02, D 1.3e+00) tau_err None relL2 y 4.79e-01 v 2.45e+00 reject [513 s]
+22:09:04 [11/14] J=7 SKSKSKSK: loss 7.940e-03 delta 1.334e-01 (stage 1 1.18e-01; flow 2.9e-03, jump 8.4e-06, guard 7.1e-06, C 1.3e-01, D 0.0e+00) tau_err None relL2 y 2.16e-01 v 7.58e-01 reject [624 s]
+22:10:22 [12/14] J=8 SKSKSKSKS: loss 3.567e-03 delta 1.177e-01 (stage 1 1.18e-01; flow 1.3e-03, jump 7.6e-06, guard 7.8e-06, C 1.2e-01, D 0.0e+00) tau_err None relL2 y 1.70e-01 v 7.71e-01 reject [649 s]
+22:11:47 [13/14] J=8 SKSKSKSKR: loss 1.172e-02 delta 3.061e-03 (stage 1 2.12e-02; flow 3.1e-03, jump 2.1e-05, guard 1.7e-05, C 9.0e-06, D 0.0e+00) tau_err 2.5763007092338697e-05 relL2 y 5.02e-04 v 4.52e-03 ACCEPT [667 s]
+22:14:32 [14/14] J=9 SKSKSKSKSK: loss 2.410e+01 delta 2.257e-01 (stage 1 1.38e-01; flow 2.3e-01, jump 1.8e-02, guard 1.7e-02, C 7.5e-02, D 0.0e+00) tau_err None relL2 y 2.24e-01 v 1.31e+00 reject [675 s]
+22:14:33 exp_pin_forward: done in 1211 s
+22:14:35 report: 14 candidates (0 failed); returned ('SKSKSKSKR', 0.003060539479692039, 2.5763007092338697e-05)

@@ -1,0 +1,362 @@
+{
+ "description": "MuJoCo pull of a press-fitted pin (pin_sim.py); every physics step of the pull, all signals at the same state (mj_fwdPosition and mj_fwdVelocity after mj_step)",
+ "data": "pin/pin_pull.npz",
+ "scene": "pin/scene_pin.xml",
+ "constants": {
+  "g": 9.81,
+  "m": 0.05,
+  "k": 2000.0,
+  "c": 2.0,
+  "N": 40.0,
+  "mu_s": 0.45,
+  "mu_k": 0.3,
+  "L": 0.0195,
+  "pull_speed": 0.02,
+  "timestep": 0.00025,
+  "rest_length": 0.029602993832433422,
+  "pin_top0": 0.4625,
+  "servo_stiffness": 10000.0,
+  "servo_damping": 160.0,
+  "v_slip": 0.001,
+  "v_stick": 0.0003
+ },
+ "events": [
+  [
+   0.5975,
+   "breakaway"
+  ],
+  [
+   0.6145,
+   "arrest"
+  ],
+  [
+   0.884,
+   "breakaway"
+  ],
+  [
+   0.901,
+   "arrest"
+  ],
+  [
+   1.1705,
+   "breakaway"
+  ],
+  [
+   1.1875,
+   "arrest"
+  ],
+  [
+   1.457,
+   "breakaway"
+  ],
+  [
+   1.464,
+   "exit"
+  ]
+ ],
+ "itinerary": "SKSKSKSKR",
+ "slip_durations_ms": [
+  17.0,
+  17.0,
+  17.0,
+  7.0
+ ],
+ "peak_force": 18.551651606052893,
+ "peak_force_time": 0.8839999999995101,
+ "out_of_fit": true,
+ "n_steps": 9100,
+ "last_time": 2.274750000000072,
+ "time_origin": 2.475499999999988,
+ "settings": {
+  "window": 1.48,
+  "stick_margin": 0.002,
+  "slip_margin": 0.001
+ },
+ "checks": {
+  "trajectory_unchanged": {
+   "steps_without": 20201,
+   "steps_with": 20201,
+   "events_identical": true,
+   "time_identical": true,
+   "max_abs_diff_time": 0.0,
+   "qpos_identical": true,
+   "max_abs_diff_qpos": 0.0,
+   "qvel_identical": true,
+   "max_abs_diff_qvel": 0.0,
+   "identical": true
+  },
+  "a_events": {
+   "equal": true,
+   "same_names": true,
+   "max_abs_time_diff": 0.0,
+   "reference": [
+    [
+     0.5975,
+     "breakaway"
+    ],
+    [
+     0.6145,
+     "arrest"
+    ],
+    [
+     0.884,
+     "breakaway"
+    ],
+    [
+     0.901,
+     "arrest"
+    ],
+    [
+     1.1705,
+     "breakaway"
+    ],
+    [
+     1.1875,
+     "arrest"
+    ],
+    [
+     1.457,
+     "breakaway"
+    ],
+    [
+     1.464,
+     "exit"
+    ]
+   ]
+  },
+  "b_spring_force": {
+   "max_abs_residual": 5.684341886080802e-14,
+   "max_abs_spring_part": 5.551115123125783e-14,
+   "max_abs_damper_part": 4.440892098500626e-16,
+   "max_abs_dx": 0.0,
+   "max_abs_dy": 0.0
+  },
+  "c_hook_height": {
+   "max_abs_trapezoid": 1.690181768997101e-05,
+   "max_abs_right_endpoint": 3.327199626923516e-15
+  },
+  "d_stick_creep": [
+   {
+    "start": 0.0,
+    "end": 0.5974999999996689,
+    "lift_at_start": -6.188940616908433e-06,
+    "lift_change": 2.5164098862274465e-05,
+    "max_abs_v": 0.0010991687330090699,
+    "interior": [
+     0.0,
+     0.59549999999967
+    ],
+    "interior_lift_change": 2.4248411318862456e-05,
+    "interior_max_abs_v": 8.994207131326775e-05
+   },
+   {
+    "start": 0.6144999999996594,
+    "end": 0.8839999999995101,
+    "lift_at_start": 0.005728961659914182,
+    "lift_change": 1.905040529222475e-05,
+    "max_abs_v": 0.0011552523184336569,
+    "interior": [
+     0.6164999999996583,
+     0.8819999999995112
+    ],
+    "interior_lift_change": 1.799515525691825e-05,
+    "interior_max_abs_v": 8.995057310310723e-05
+   },
+   {
+    "start": 0.9009999999995006,
+    "end": 1.1704999999993513,
+    "lift_at_start": 0.011459418626643937,
+    "lift_change": 1.9023837223210854e-05,
+    "max_abs_v": 0.0011301890074750436,
+    "interior": [
+     0.9029999999994995,
+     1.1684999999993524
+    ],
+    "interior_lift_change": 1.799413732968963e-05,
+    "interior_max_abs_v": 8.994677372043289e-05
+   },
+   {
+    "start": 1.1874999999993419,
+    "end": 1.4569999999991925,
+    "lift_at_start": 0.01718921441182063,
+    "lift_change": 1.903571028320783e-05,
+    "max_abs_v": 0.0011413896029847262,
+    "interior": [
+     1.1894999999993408,
+     1.4549999999991936
+    ],
+    "interior_lift_change": 1.7994592233328693e-05,
+    "interior_max_abs_v": 8.994847163453522e-05
+   }
+  ],
+  "e_slip_friction": [
+   {
+    "start": 0.5974999999996689,
+    "end": 0.6144999999996594,
+    "end_event": "arrest",
+    "rows": [
+     0.5984999999996683,
+     0.61349999999966
+    ],
+    "mean": 11.99744546753481,
+    "min": 11.958599432479943,
+    "max": 12.05651434573911,
+    "corrected_mean": 12.0,
+    "corrected_min": 11.99999999999999,
+    "corrected_max": 12.000000000000007,
+    "acc": [
+     -82.8011350401201,
+     113.02869147822258
+    ],
+    "max_abs_v": 0.5407288896650791,
+    "lift_change": 0.005709986501668816
+   },
+   {
+    "start": 0.8839999999995101,
+    "end": 0.9009999999995006,
+    "end_event": "arrest",
+    "rows": [
+     0.8849999999995095,
+     0.8999999999995012
+    ],
+    "mean": 11.997441616577143,
+    "min": 11.958588423113996,
+    "max": 12.05652695615512,
+    "corrected_mean": 12.0,
+    "corrected_min": 11.99999999999999,
+    "corrected_max": 12.00000000000001,
+    "acc": [
+     -82.82315377201266,
+     113.05391231024426
+    ],
+    "max_abs_v": 0.5408661678249885,
+    "lift_change": 0.005711406561437531
+   },
+   {
+    "start": 1.1704999999993513,
+    "end": 1.1874999999993419,
+    "end_event": "arrest",
+    "rows": [
+     1.1714999999993507,
+     1.1864999999993424
+    ],
+    "mean": 11.997443337539682,
+    "min": 11.958593343112598,
+    "max": 12.0565213206599,
+    "corrected_mean": 12.0,
+    "corrected_min": 11.99999999999999,
+    "corrected_max": 12.00000000000001,
+    "acc": [
+     -82.81331377480294,
+     113.04264131979524
+    ],
+    "max_abs_v": 0.540804819300599,
+    "lift_change": 0.005710771947953483
+   },
+   {
+    "start": 1.4569999999991925,
+    "end": 1.4639999999991886,
+    "end_event": "exit",
+    "rows": [
+     1.457999999999192,
+     1.4629999999991892
+    ],
+    "mean": 12.038293171302618,
+    "min": 12.015534374625531,
+    "max": 12.056523839118157,
+    "corrected_mean": 12.0,
+    "corrected_min": 11.99999999999999,
+    "corrected_max": 12.000000000000009,
+    "acc": [
+     31.068749251064176,
+     113.04767823631556
+    ],
+    "max_abs_v": 0.5365986957960569,
+    "lift_change": 0.002404917839985806
+   }
+  ],
+  "f_old_recording": {
+   "path": "~/Dyassembly_robotics/dapinn-hybrid-surrogates/pin_extraction/data/pin.npz",
+   "rows_old": 9100,
+   "rows_new": 9100,
+   "old_constants": {
+    "g": 9.81,
+    "pin_mass": 0.05,
+    "puller_k": 2000.0,
+    "puller_c": 2.0,
+    "puller_rest_length": 0.029602993832433422,
+    "pin_top0": 0.4625,
+    "fit_normal": 40.0,
+    "mu_static": 0.45,
+    "mu_kinetic": 0.3,
+    "fit_length": 0.0195,
+    "pull_speed": 0.02,
+    "timestep": 0.00025
+   },
+   "same_constants": {
+    "pin_top0": true,
+    "rest_length": true,
+    "m": true
+   },
+   "port_max_abs_diff": {
+    "pin_t": 0.0,
+    "pin_tcp_z": 0.0,
+    "pin_tcp_vz": 0.0,
+    "pin_spring_length": 0.0,
+    "pin_spring_rate": 0.0,
+    "pin_spring_force": 0.0,
+    "pin_lift": 0.0,
+    "pin_speed": 0.0,
+    "pin_friction_state": 0.0
+   },
+   "same_row_max_abs_diff": {
+    "pin_t": 0.0,
+    "pin_tcp_vz": 0.0,
+    "pin_lift": 0.0,
+    "pin_speed": 0.0,
+    "pin_friction_state": 0.0
+   },
+   "shifted_max_abs_diff": {
+    "pin_tcp_z": 0.0,
+    "pin_spring_length": 0.0,
+    "pin_spring_rate": 0.0,
+    "pin_spring_force": 0.0
+   },
+   "delta": {
+    "max_abs_window": 3.3803516500507946e-05,
+    "stick": [
+     -1.1888584561248194e-10,
+     1.520370127294779e-05
+    ],
+    "slip": [
+     4.17140343433875e-06,
+     1.56413635465924e-05
+    ],
+    "free": [
+     9.01604145409074e-06,
+     3.3803516500507946e-05
+    ],
+    "max_abs_minus_hook_step": 8.673617379884035e-19,
+    "hook_step_stick": [
+     -1.032762209085547e-10,
+     1.520370127294779e-05
+    ],
+    "hook_step_slip": [
+     4.17140343433875e-06,
+     1.56413635465924e-05
+    ],
+    "max_abs_pin_step_stick": 2.8881307960818003e-07,
+    "max_abs_pin_step_slip": 0.00013521654195624774,
+    "max_abs_old_spring_minus_old_delta_slip": 0.0001352165419562512,
+    "max_abs_old_spring_minus_old_delta_stick": 2.888130796047106e-07
+   }
+  }
+ },
+ "environment": {
+  "python": "3.13.2",
+  "numpy": "2.4.3",
+  "mujoco": "3.14.0",
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm"
+ }
+}

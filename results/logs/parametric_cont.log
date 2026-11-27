@@ -1,0 +1,26 @@
+[init] loaded /Users/shivanshutripathi/Dyassembly_robotics_LCSS_new/code/results/parametric_ckpt/forward_init.pt: tau_hat [0.45153  1.187523 1.78737 ]
+[w64_n23] loaded /Users/shivanshutripathi/Dyassembly_robotics_LCSS_new/code/results/parametric_ckpt/w64_n23.pt: loss 7.837e-02
+[w64_n23_lb10k] lbfgs  eval      0  loss 7.837e-02  flow 5.8e-06 init 6.2e-07 jump 1.1e-06 guard 3.4e-07  tau(0.815) [0.45182 1.18899 1.79065]  [1 s]
+[w64_n23_lb10k] lbfgs  eval   1000  loss 6.759e-02  flow 4.4e-06 init 8.3e-07 jump 1.3e-06 guard 2.5e-07  tau(0.815) [0.45189 1.1892  1.79092]  [54 s]
+[w64_n23_lb10k] lbfgs  eval   2000  loss 5.684e-02  flow 3.7e-06 init 8.5e-07 jump 8.4e-07 guard 2.5e-07  tau(0.815) [0.45184 1.18888 1.79028]  [103 s]
+[w64_n23_lb10k] lbfgs  eval   3000  loss 4.585e-02  flow 3.0e-06 init 5.4e-07 jump 6.0e-07 guard 4.6e-07  tau(0.815) [0.45182 1.18865 1.78964]  [150 s]
+[w64_n23_lb10k] lbfgs  eval   4000  loss 3.628e-02  flow 2.6e-06 init 3.7e-07 jump 4.7e-07 guard 2.1e-07  tau(0.815) [0.4517  1.1883  1.78896]  [199 s]
+[w64_n23_lb10k] lbfgs  eval   5000  loss 3.105e-02  flow 2.1e-06 init 3.5e-07 jump 4.6e-07 guard 1.5e-07  tau(0.815) [0.45164 1.18797 1.78829]  [248 s]
+[w64_n23_lb10k] done: 266 s, 5383 evaluations, loss 7.837e-02 -> 2.889e-02 (off-grid 2.271e-02); cumulative 15000 Adam + 10000 L-BFGS, 1449 s
+[w64_n23_lb15k] lbfgs  eval      0  loss 2.889e-02  flow 2.0e-06 init 3.0e-07 jump 4.5e-07 guard 1.3e-07  tau(0.815) [0.45162 1.18792 1.78822]  [0 s]
+[w64_n23_lb15k] lbfgs  eval   1000  loss 2.677e-02  flow 1.8e-06 init 2.9e-07 jump 4.1e-07 guard 1.4e-07  tau(0.815) [0.45162 1.18787 1.78812]  [46 s]
+[w64_n23_lb15k] lbfgs  eval   2000  loss 2.487e-02  flow 1.6e-06 init 3.1e-07 jump 4.0e-07 guard 1.5e-07  tau(0.815) [0.45165 1.18797 1.78821]  [93 s]
+[w64_n23_lb15k] lbfgs  eval   3000  loss 2.289e-02  flow 1.5e-06 init 2.8e-07 jump 3.3e-07 guard 1.5e-07  tau(0.815) [0.45165 1.18795 1.78817]  [141 s]
+[w64_n23_lb15k] lbfgs  eval   4000  loss 2.149e-02  flow 1.4e-06 init 2.5e-07 jump 3.5e-07 guard 1.3e-07  tau(0.815) [0.45166 1.18799 1.78825]  [179 s]
+[w64_n23_lb15k] lbfgs  eval   5000  loss 1.993e-02  flow 1.4e-06 init 2.0e-07 jump 3.3e-07 guard 1.1e-07  tau(0.815) [0.45162 1.18791 1.78815]  [224 s]
+[w64_n23_lb15k] done: 236 s, 5389 evaluations, loss 2.889e-02 -> 1.922e-02 (off-grid 1.493e-02); cumulative 15000 Adam + 15000 L-BFGS, 1685 s
+selected by training loss: w64_n23_lb15k w64_n23: 7.837e-02, w64_n23_lb10k: 2.889e-02, w64_n23_lb15k: 1.922e-02
+[w64_n23] train range: tau_err 1.18e-02 s, traj 1.48e-01, delta 1.04e-02; extrapolation: tau_err 2.41e-02 s, traj 2.98e-01, delta 2.24e-02
+[w64_n23_lb10k] train range: tau_err 6.65e-03 s, traj 8.33e-02, delta 5.43e-03; extrapolation: tau_err 1.70e-02 s, traj 2.14e-01, delta 1.48e-02
+[w64_n23_lb15k] train range: tau_err 6.18e-03 s, traj 7.89e-02, delta 5.04e-03; extrapolation: tau_err 1.60e-02 s, traj 2.05e-01, delta 1.39e-02
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+wrote /Users/shivanshutripathi/Dyassembly_robotics_LCSS_new/code/results/parametric.json, tables, /Users/shivanshutripathi/Dyassembly_robotics_LCSS_new/code/figures/parametric.pdf; cost {'surrogate_train_s': 1685.2499163340544, 'forward_init_s': 24.860972625087015, 'surrogate_total_s': 1710.1108889591414, 'all_configs_train_s': 1685.2499163340544, 'surrogate_cum_n_evals': 31106, 'forward_one_s': 24.860972625087015, 'n_test': 45, 'forward_all_test_s': 1118.7437681289157, 'ratio_surrogate_total_to_forward_all': 1.5285992536246968, 'break_even_n_mu': 68.78696641311136, 'online_eval_all_test_s': 0.7513319998979568, 'online_eval_per_mu_s': 0.01669626666439904, 'online_eval_points': 2001}
+total wall time 566 s

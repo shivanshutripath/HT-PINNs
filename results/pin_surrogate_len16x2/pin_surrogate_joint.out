@@ -1,0 +1,3 @@
+22:38:24 loaded the checkpoint of the march
+22:49:22 joint training: 10666 evaluations, loss 2.435e+00 -> 1.425e+00 [658 s]
+22:50:25 report (final): on the training range delta 4.98e-03 to 6.38e-02 (23/41 below the tolerance), tau_err max 0.0020459090296893745, median 0.0008128623035590365, rel L2 y max 0.031118949053717752, v max 0.28894242207240417; query 30 ms

@@ -1,0 +1,10 @@
+seed 3: K=40 noise=0.05  train={'n_adam': 3000, 'lr': 0.005, 'lr_final': 0.0001, 'n_lbfgs': 2000, 'n_lbfgs_fixed': 1000}
+J=0 guards=(): loss 4.221e+03 delta 6.95e+00 (C 6.4e+00, D 0.0e+00) rms 2.95e+00 mu [0.5] reject [10s]
+J=1 guards=(0,): loss 5.691e+02 delta 4.01e+00 (C 4.0e+00, D 0.0e+00) rms 1.08e+00 mu [0.9999999998633051] reject [17s]
+J=2 guards=(0, 0): loss 8.383e+00 delta 3.96e-01 (C 4.0e-01, D 0.0e+00) rms 1.44e-01 mu [0.859703198041478] reject [17s]
+J=3 guards=(0, 0, 0): loss 1.048e+00 delta 2.66e-03 (C 2.6e-04, D 0.0e+00) rms 5.05e-02 mu [0.7959706416305987] ACCEPT [18s]
+J=4 guards=(0, 0, 0, 0): loss 5.606e+00 delta 8.15e-03 (C 2.1e-03, D 0.0e+00) rms 1.15e-01 mu [0.7389357175038979] reject [22s]
+J=5 guards=(0, 0, 0, 0, 0): loss 1.451e+01 delta 1.11e-02 (C 4.3e-03, D 0.0e+00) rms 1.84e-01 mu [0.6839278799041015] reject [25s]
+J=6 guards=(0, 0, 0, 0, 0, 0): loss 1.756e+01 delta 2.99e-01 (C 2.5e-02, D 3.0e-01) rms 2.01e-01 mu [0.6696181722641334] reject [31s]
+LS: mu_LS=0.796493 |err|=3.51e-03 (1s)
+seed 3 done: J_hat=3 wall 140s

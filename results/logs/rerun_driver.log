@@ -1,0 +1,13 @@
+03:53:24 start: exp_inverse (5 procs)
+03:55:52 exp_inverse exit 0
+03:55:52 start: exp_data (5 procs), exp_inequalities, exp_architecture
+03:59:12 exp_architecture exit 0
+04:02:13 exp_inequalities exit 0
+04:07:14 exp_data exit 0
+04:07:14 start: exp_baselines (HT-PINN part; the single networks are cached)
+04:07:55 exp_baselines exit 0
+04:07:55 start: exp_pin (7 workers)
+05:23:48 exp_pin exit 0
+05:23:48 start: exp_pin_variants (4 procs)
+05:35:21 exp_pin_variants exit 0
+05:35:21 ALL DONE

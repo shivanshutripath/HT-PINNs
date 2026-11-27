@@ -1,0 +1,54 @@
+[11:14:15] data: K = 1481, realized noise rms / noise {'0': 0.9909599324147991, '1': 1.0101279280240467, '2': 1.0149162597000585, '3': 0.980695271272253, '4': 1.0117063023397148}
+[11:14:18] check FastPinExtraction at (0.45, 0.3): bitwise identical True (2.17s vs 0.93s)
+[11:14:21] check FastPinExtraction at (0.5, 0.35): bitwise identical True (2.31s vs 1.01s)
+[11:14:24] check FastPinExtraction at (0.6123, 0.4567): bitwise identical True (2.16s vs 0.93s)
+[11:14:26] check stick_exact vs reference at (0.4500, 0.3000): same guards True max|dtau| 5.026179472622516e-11 max|ddelta| 2.5829465302718013e-11 rms/noise 81.35231435658595
+[11:14:27] check stick_exact vs reference at (0.4515, 0.3020): same guards True max|dtau| 1.7000179042270247e-11 max|ddelta| 8.719392395606373e-12 rms/noise 78.16969060338837
+[11:14:28] check stick_exact vs reference at (0.5000, 0.3500): same guards True max|dtau| 1.2532463955494677e-10 max|ddelta| 6.400893096808469e-11 rms/noise 62.84367975554323
+[11:14:29] check stick_exact vs reference at (0.3700, 0.2400): same guards True max|dtau| 3.3352276496145805e-10 max|ddelta| 1.4843237489819971e-10 rms/noise 91.82489763106705
+[11:14:30] check stick_exact vs reference at (0.4520, 0.3020): same guards True max|dtau| 2.226698825325002e-10 max|ddelta| 2.0211301078945643e-10 rms/noise 71.21112502515537
+[11:14:31] check stick_exact vs reference at (0.4515, 0.3000): same guards True max|dtau| 2.054705294796122e-10 max|ddelta| 2.343616535647325e-10 rms/noise 63.36672380960681
+[11:14:32] check stick_exact vs reference at (0.2750, 0.1625): same guards True max|dtau| 1.4373846557447223e-10 max|ddelta| 8.613671473138573e-11 rms/noise 159.77318381054425
+[11:14:33] check stick_exact vs reference at (0.4250, 0.1625): same guards True max|dtau| 8.503442394669491e-11 max|ddelta| 7.677418596696572e-11 rms/noise 134.55084785453525
+[11:14:35] check stick_exact vs reference at (0.4250, 0.2875): same guards True max|dtau| 1.8741119767184955e-10 max|ddelta| 1.3063440303454077e-10 rms/noise 125.9458015945813
+[11:14:36] check stick_exact vs reference at (0.4250, 0.4125): same guards True max|dtau| 1.315932918188878e-10 max|ddelta| 4.609658141307982e-12 rms/noise 76.20490949077184
+[11:14:38] check stick_exact vs reference at (0.5750, 0.1625): same guards True max|dtau| 1.1580336689576143e-10 max|ddelta| 1.9477998706128596e-10 rms/noise 165.5358960947737
+[11:14:39] check stick_exact vs reference at (0.5750, 0.2875): same guards True max|dtau| 2.0291701652297434e-10 max|ddelta| 1.9945272083238264e-10 rms/noise 151.97917656379215
+[11:14:41] check stick_exact vs reference at (0.5750, 0.4125): same guards True max|dtau| 4.360292127358889e-10 max|ddelta| 2.4330120383664333e-10 rms/noise 108.15986565658365
+[11:14:42] check stick_exact vs reference at (0.5750, 0.5375): same guards True max|dtau| 1.2459155929178678e-10 max|ddelta| 1.5796582791827163e-11 rms/noise 141.082408851685
+[11:14:44] check stick_exact vs reference at (0.7250, 0.1625): same guards True max|dtau| 1.6986412276764895e-14 max|ddelta| 8.843180907599363e-13 rms/noise 203.14726192057995
+[11:14:45] check stick_exact vs reference at (0.7250, 0.2875): same guards True max|dtau| 1.6986412276764895e-14 max|ddelta| 3.146722465929841e-12 rms/noise 139.46428308680728
+[11:14:47] check stick_exact vs reference at (0.7250, 0.4125): same guards True max|dtau| 9.883205365213144e-13 max|ddelta| 1.2932510964902555e-12 rms/noise 153.56060064175415
+[11:14:48] check stick_exact vs reference at (0.7250, 0.5375): same guards True max|dtau| 1.6032530858467453e-10 max|ddelta| 1.0209551780382409e-10 rms/noise 158.3022937330917
+[11:14:49] check stick_exact vs reference at (0.5822, 0.2349): same guards True max|dtau| 3.8332381713246377e-10 max|ddelta| 5.078514202054574e-10 rms/noise 162.3072709356236
+[11:14:50] check stick_exact vs reference at (0.2246, 0.1083): same guards True max|dtau| 2.6809476860734094e-10 max|ddelta| 1.0681345608345993e-10 rms/noise 185.66992916649207
+[11:14:51] check stick_exact vs reference at (0.6880, 0.5564): same guards True max|dtau| 8.085618841136011e-10 max|ddelta| 3.639796970766884e-10 rms/noise 168.6113810813301
+[11:14:52] check stick_exact vs reference at (0.5640, 0.4647): same guards True max|dtau| 1.7798407192515242e-10 max|ddelta| 6.047884935911352e-11 rms/noise 112.22625650469304
+[11:14:54] check stick_exact vs reference at (0.6895, 0.1014): same guards True max|dtau| 1.5765166949677223e-14 max|ddelta| 3.190329944668946e-14 rms/noise 208.34849696094082
+[11:14:55] check stick_exact vs reference at (0.7144, 0.1168): same guards True max|dtau| 1.6653345369377348e-14 max|ddelta| 3.419703756279979e-14 rms/noise 205.2192989756895
+[11:14:56] check stick_exact vs reference at (0.3200, 0.3250): infeasible, raw {'reference': {'n_events': 2, 'first_events': [[0.43825385315241316, 'breakaway'], [0.43825385315241316, 'arrest']]}, 'stick_exact': {'error': 'too many events'}}
+[11:14:57] check stick_exact vs reference at (0.5000, 0.5500): infeasible, raw {'reference': {'error': 'too many events'}, 'stick_exact': {'error': 'too many events'}}
+[11:14:57] solver check summary: {'n_points': 24, 'all_same_guards': True, 'max_abs_dtau': 8.085618841136011e-10, 'max_abs_ddelta': 5.078514202054574e-10, 'max_abs_drms_over_noise': 2.506159830772958e-07, 'mean_seconds_stick_exact': 0.16280362311711846, 'mean_seconds_reference': 1.1166965069132857, 'n_failed_both': 0, 'n_disagree_ok': 0}
+[11:14:58] least squares, seed 0, 20 starts
+[11:15:05]   centre         seed 0: (0.5000, 0.3500) -> (0.452666, 0.300502) rms/noise 1.1146  SKSKSKSKR  max|event err| 4.40e-04 s  status 3 nfev 37 njev 31 solves 99 7s
+[11:15:37]   earlier_paper  seed 0: (0.3700, 0.2400) -> (0.455716, 0.342815) rms/noise 53.1096  SKSKSKSKSKR  max|event err| n/a (other structure)  status 2 nfev 129 njev 129 solves 387 32s
+[11:15:55]   grid_s0_k0     seed 0: (0.2750, 0.1625) -> (0.432534, 0.341009) rms/noise 52.1221  SKSKSKSKSKSKR  max|event err| n/a (other structure)  status 2 nfev 59 njev 56 solves 171 18s
+[11:15:55]   grid_s0_k1     seed 0: start (0.2750, 0.2875) infeasible (no solution: mu_k >= mu_s (Zeno execution at the first breakaway))
+[11:15:55]   grid_s0_k2     seed 0: start (0.2750, 0.4125) infeasible (no solution: mu_k >= mu_s (Zeno execution at the first breakaway))
+[11:15:55]   grid_s0_k3     seed 0: start (0.2750, 0.5375) infeasible (no solution: mu_k >= mu_s (Zeno execution at the first breakaway))
+[11:15:59]   grid_s1_k0     seed 0: (0.4250, 0.1625) -> (0.512512, 0.290873) rms/noise 85.0995  SKSKSKR  max|event err| n/a (other structure)  status 2 nfev 41 njev 41 solves 123 5s
+[11:16:07]   grid_s1_k1     seed 0: (0.4250, 0.2875) -> (0.464476, 0.335046) rms/noise 68.2397  SKSKSKSKS  max|event err| n/a (other structure)  status 3 nfev 47 njev 35 solves 117 7s
+[11:16:20]   grid_s1_k2     seed 0: (0.4250, 0.4125) -> (0.361967, 0.345264) rms/noise 45.2010  SKSKSKSKSKSKSKSKSKSKSKSKSKSKSKSKSKSKSKSKR  max|event err| n/a (other structure)  status 3 nfev 32 njev 17 solves 66 13s
+[11:16:20]   grid_s1_k3     seed 0: start (0.4250, 0.5375) infeasible (no solution: mu_k >= mu_s (Zeno execution at the first breakaway))
+[11:16:29]   grid_s2_k0     seed 0: (0.5750, 0.1625) -> (0.678482, 0.318792) rms/noise 132.5156  SKSKR  max|event err| n/a (other structure)  status 0 nfev 200 njev 200 solves 600 9s
+[11:16:33]   grid_s2_k1     seed 0: (0.5750, 0.2875) -> (0.559188, 0.298780) rms/noise 94.9976  SKSKS  max|event err| n/a (other structure)  status 2 nfev 80 njev 80 solves 240 4s
+[11:16:37]   grid_s2_k2     seed 0: (0.5750, 0.4125) -> (0.452666, 0.300502) rms/noise 1.1146  SKSKSKSKR  max|event err| 4.40e-04 s  status 3 nfev 55 njev 50 solves 155 4s
+[11:16:42]   grid_s2_k3     seed 0: (0.5750, 0.5375) -> (0.386781, 0.336827) rms/noise 46.6290  SKSKSKSKSKSKSKSKSKSKR  max|event err| n/a (other structure)  status 2 nfev 23 njev 23 solves 69 5s
+[11:16:44]   grid_s3_k0     seed 0: (0.7250, 0.1625) -> (0.736904, 0.321112) rms/noise 135.7346  SKS  max|event err| n/a (other structure)  status 2 nfev 27 njev 27 solves 81 1s
+[11:16:44]   grid_s3_k1     seed 0: (0.7250, 0.2875) -> (0.736904, 0.321112) rms/noise 135.7346  SKS  max|event err| n/a (other structure)  status 2 nfev 27 njev 27 solves 81 1s
+[11:16:58]   grid_s3_k2     seed 0: (0.7250, 0.4125) -> (0.666771, 0.315098) rms/noise 143.7369  SKSKR  max|event err| n/a (other structure)  status 2 nfev 193 njev 193 solves 579 14s
+[11:17:03]   grid_s3_k3     seed 0: (0.7250, 0.5375) -> (0.559188, 0.298780) rms/noise 94.9976  SKSKS  max|event err| n/a (other structure)  status 2 nfev 120 njev 120 solves 360 5s
+[11:17:09]   near_1         seed 0: (0.4520, 0.3020) -> (0.455610, 0.309584) rms/noise 57.4986  SKSKSKSKR  max|event err| 2.87e-02 s  status 2 nfev 52 njev 44 solves 140 5s
+[11:17:12]   near_2         seed 0: (0.4515, 0.3000) -> (0.455595, 0.309546) rms/noise 57.4984  SKSKSKSKR  max|event err| 2.87e-02 s  status 2 nfev 30 njev 23 solves 76 3s
+[11:17:12] least squares, seeds [1, 2, 3, 4], starts ['centre', 'earlier_paper', 'near_1', 'near_2']
+[11:17:15]   centre         seed 1: (0.5000, 0.3500) -> (0.452678, 0.300535) rms/noise 1.1425  SKSKSKSKR  max|event err| 4.26e-04 s  status 3 nfev 43 njev 33 solves 106 3s

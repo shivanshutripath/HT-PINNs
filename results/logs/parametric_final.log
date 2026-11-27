@@ -1,0 +1,14 @@
+[init] loaded /Users/shivanshutripathi/Dyassembly_robotics_LCSS_new/code/results/parametric_ckpt/forward_init.pt: tau_hat [0.45153  1.187523 1.78737 ]
+[w64_n23] loaded /Users/shivanshutripathi/Dyassembly_robotics_LCSS_new/code/results/parametric_ckpt/w64_n23.pt: loss 7.837e-02
+[w64_n23_lb10k] loaded /Users/shivanshutripathi/Dyassembly_robotics_LCSS_new/code/results/parametric_ckpt/w64_n23_lb10k.pt: loss 2.889e-02
+[w64_n23_lb15k] loaded /Users/shivanshutripathi/Dyassembly_robotics_LCSS_new/code/results/parametric_ckpt/w64_n23_lb15k.pt: loss 1.922e-02
+selected by training loss: w64_n23_lb15k w64_n23: 7.837e-02, w64_n23_lb10k: 2.889e-02, w64_n23_lb15k: 1.922e-02
+[w64_n23] train range: tau_err 1.18e-02 s, traj 1.48e-01, delta 1.04e-02; extrapolation: tau_err 2.41e-02 s, traj 2.98e-01, delta 2.24e-02
+[w64_n23_lb10k] train range: tau_err 6.65e-03 s, traj 8.33e-02, delta 5.43e-03; extrapolation: tau_err 1.70e-02 s, traj 2.14e-01, delta 1.48e-02
+[w64_n23_lb15k] train range: tau_err 6.18e-03 s, traj 7.89e-02, delta 5.04e-03; extrapolation: tau_err 1.60e-02 s, traj 2.05e-01, delta 1.39e-02
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+wrote /Users/shivanshutripathi/Dyassembly_robotics_LCSS_new/code/results/parametric.json, tables, /Users/shivanshutripathi/Dyassembly_robotics_LCSS_new/code/figures/parametric.pdf; cost {'surrogate_train_s': 1685.2499163340544, 'forward_init_s': 24.860972625087015, 'surrogate_total_s': 1710.1108889591414, 'all_configs_train_s': 1685.2499163340544, 'surrogate_cum_n_evals': 31106, 'forward_one_s': 24.860972625087015, 'n_test': 45, 'forward_all_test_s': 1118.7437681289157, 'ratio_surrogate_total_to_forward_all': 1.5285992536246968, 'break_even_n_mu': 68.78696641311136, 'online_eval_all_test_s': 0.6762022499460727, 'online_eval_per_mu_s': 0.015026716665468282, 'online_eval_points': 2001, 'note_wall_clock': "surrogate_* and forward_* above are wall-clock times of the actual runs; the surrogate trained under a machine load 2-3x heavier than the forward solve, so use 'same_conditions' (per-evaluation costs measured back to back) to compare.", 'same_conditions': {'per_eval_s': {'forward': {'adam': 0.0014126947900513188, 'lbfgs': 0.0021510239804118144}, 'surrogate': {'adam': 0.029633608749718404, 'lbfgs': 0.029992084960998377}}, 'load_average': [2.91552734375, 6.7529296875, 18.87548828125], 'seconds_spent': 26.353612374980003, 'forward_evals': 6146, 'forward_adam': 3000, 'surrogate_evals': 31106, 'surrogate_adam': 15000, 'forward_one_s': 11.005205812529525, 'surrogate_train_s': 927.556651627616, 'surrogate_total_s': 938.5618574401456, 'forward_all_test_s': 495.2342615638286, 'ratio_surrogate_total_to_forward_all': 1.8951876521555615, 'break_even_n_mu': 85.28344434700027}}
+total wall time 87 s

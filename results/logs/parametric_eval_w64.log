@@ -1,0 +1,10 @@
+[init] loaded /Users/shivanshutripathi/Dyassembly_robotics_LCSS_new/code/results/parametric_ckpt/forward_init.pt: tau_hat [0.45153  1.187523 1.78737 ]
+[w64_n23] loaded /Users/shivanshutripathi/Dyassembly_robotics_LCSS_new/code/results/parametric_ckpt/w64_n23.pt: loss 7.837e-02
+selected by training loss: w64_n23 w64_n23: 7.837e-02
+[w64_n23] train range: tau_err 1.18e-02 s, traj 1.48e-01, delta 1.04e-02; extrapolation: tau_err 2.41e-02 s, traj 2.98e-01, delta 2.24e-02
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+wrote /Users/shivanshutripathi/Dyassembly_robotics_LCSS_new/code/results/parametric.json, tables, /Users/shivanshutripathi/Dyassembly_robotics_LCSS_new/code/figures/parametric.pdf; cost {'surrogate_train_s': 1183.1189589590067, 'forward_init_s': 24.860972625087015, 'surrogate_total_s': 1207.9799315840937, 'all_configs_train_s': 1183.1189589590067, 'forward_one_s': 24.860972625087015, 'n_test': 45, 'forward_all_test_s': 1118.7437681289157, 'ratio_surrogate_total_to_forward_all': 1.0797646127713627, 'break_even_n_mu': 48.589407574711316, 'online_eval_all_test_s': 1.4142792080529034, 'online_eval_per_mu_s': 0.031428426845620076, 'online_eval_points': 2001}
+total wall time 34 s

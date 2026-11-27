@@ -1,0 +1,4 @@
+lift_t1: delta 0.2292, misfit/noise 32.13, mu (0.4134, 0.3374) [125 s]
+delta_v0: delta 0.0157, misfit/noise 1.04, mu (0.4523, 0.3019) [669 s]
+delta_id: delta 0.0177, misfit/noise 1.00, mu (0.4513, 0.3004) [682 s]
+lift_id: delta 0.0310, misfit/noise 0.99, mu (0.4501, 0.3000) [689 s]

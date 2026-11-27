@@ -1,0 +1,28 @@
+warm_lbfgs   mu_new 0.76 data seed 2: accepted after 150 evals (lbfgs, 1.8s); delta 9.11e-03 rms/noise 1.05 mu 0.7616 tau_err 4.2e-03
+warm_lbfgs   mu_new 0.76 data seed 1: accepted after 150 evals (lbfgs, 1.8s); delta 9.64e-03 rms/noise 0.72 mu 0.7613 tau_err 5.8e-04
+warm_lbfgs   mu_new 0.78 data seed 1: accepted after 125 evals (lbfgs, 0.7s); delta 4.99e-03 rms/noise 0.71 mu 0.7802 tau_err 1.2e-03
+warm_lbfgs   mu_new 0.76 data seed 3: accepted after 150 evals (lbfgs, 0.9s); delta 9.16e-03 rms/noise 1.02 mu 0.7609 tau_err 1.6e-03
+warm_lbfgs   mu_new 0.78 data seed 2: accepted after 125 evals (lbfgs, 0.8s); delta 5.10e-03 rms/noise 1.05 mu 0.7810 tau_err 2.0e-03
+warm_lbfgs   mu_new 0.78 data seed 3: accepted after 125 evals (lbfgs, 0.7s); delta 7.91e-03 rms/noise 1.01 mu 0.7810 tau_err 6.5e-04
+warm_lbfgs   mu_new 0.82 data seed 1: accepted after 125 evals (lbfgs, 0.8s); delta 5.11e-03 rms/noise 0.72 mu 0.8191 tau_err 2.1e-03
+warm_lbfgs   mu_new 0.82 data seed 2: accepted after 125 evals (lbfgs, 0.8s); delta 5.51e-03 rms/noise 1.05 mu 0.8197 tau_err 5.0e-04
+warm_lbfgs   mu_new 0.82 data seed 3: accepted after 125 evals (lbfgs, 0.8s); delta 4.36e-03 rms/noise 0.98 mu 0.8186 tau_err 2.8e-03
+warm_lbfgs   mu_new 0.84 data seed 1: accepted after 150 evals (lbfgs, 1.1s); delta 8.53e-03 rms/noise 0.74 mu 0.8395 tau_err 1.3e-03
+warm_lbfgs   mu_new 0.84 data seed 2: accepted after 175 evals (lbfgs, 1.1s); delta 5.76e-03 rms/noise 1.05 mu 0.8398 tau_err 3.3e-04
+warm_lbfgs   mu_new 0.84 data seed 3: accepted after 150 evals (lbfgs, 0.9s); delta 9.92e-03 rms/noise 0.98 mu 0.8379 tau_err 2.7e-03
+warm_lbfgs   mu_new 0.86 data seed 1: accepted after 175 evals (lbfgs, 1.1s); delta 8.76e-03 rms/noise 0.72 mu 0.8603 tau_err 8.6e-04
+warm_lbfgs   mu_new 0.86 data seed 2: accepted after 225 evals (lbfgs, 1.4s); delta 7.91e-03 rms/noise 1.05 mu 0.8600 tau_err 5.7e-04
+warm_lbfgs   mu_new 0.86 data seed 3: accepted after 200 evals (lbfgs, 1.2s); delta 9.62e-03 rms/noise 1.00 mu 0.8599 tau_err 4.1e-04
+warm_lbfgs   mu_new 0.88 data seed 1: accepted after 250 evals (lbfgs, 1.6s); delta 9.39e-03 rms/noise 0.74 mu 0.8803 tau_err 1.4e-03
+warm_lbfgs   mu_new 0.88 data seed 2: accepted after 400 evals (lbfgs, 2.5s); delta 6.42e-03 rms/noise 1.05 mu 0.8807 tau_err 1.0e-03
+warm_lbfgs   mu_new 0.88 data seed 3: accepted after 375 evals (lbfgs, 2.3s); delta 9.64e-03 rms/noise 1.00 mu 0.8801 tau_err 3.9e-04
+cold_restart mu_new 0.88 data seed 2: accepted after 4575 evals (lbfgs, 22.2s); delta 9.90e-03 rms/noise 1.05 mu 0.8803 tau_err 1.3e-03
+summary extra: {'n_accepted': 18, 'n': 18, 'evals_mean': 183.33333333333334, 'evals_min': 125.0, 'evals_max': 400.0, 'seconds_net_mean': 1.1821395859070536, 'speedup_vs_cold_evals_mean_of_ratios': 23.31489262371615, 'speedup_vs_cold_evals_median': 23.166666666666668, 'speedup_vs_cold_evals_min': 12.4, 'speedup_vs_cold_evals_max': 29.2, 'speedup_vs_cold_seconds_net_mean_of_ratios': 19.56860545590447, 'n_pairs': 17, 'speedup_vs_cold_evals_ratio_of_means': 20.18983957219251, 'speedup_vs_cold_incl_restart_mean_of_ratios': 23.247537477954143, 'n_pairs_incl_restart': 18, 'mu_err_mean': 0.0007155731657476874, 'mu_err_max': 0.002128592612968494, 'tau_err_mean': 0.0013539518148873502, 'tau_err_max': 0.004207545014968117, 'stage_at_accept': {'lbfgs': 18, 'lbfgs_fixed_tau': 0, None: 0}}
+cold restarts: [{'mu_new': 0.88, 'data_seed': 2, 'accepted': True, 'evals_to_accept': 4575, 'first_attempt_evals': 4266, 'algorithm1_cold_evals': 8841, 'mu': 0.8802544632592166, 'mu_err': 0.0002544632592166307, 'tau_err': 0.0013283953428153694, 'tau_init': [0.48515185403587546, 1.155838300345451, 1.3714236191396862], 'final_defect': {'init': 0.00032330196443720936, 'flow': 0.009899774604205828, 'jump': 0.0002913111533616928, 'guard': 0.00022306201665678316, 'C': 0.0004970637252694754, 'D': 0.0, 'delta': 0.009899774604205828, 'rms': 0.010476709885024076}}]
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+extras done in 37s -> /Users/shivanshutripathi/Dyassembly_robotics_LCSS_new/code/results/transfer.json

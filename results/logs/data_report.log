@@ -1,0 +1,20 @@
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+K010_s0.010: 2/5 correct (0 wrong J, 3 none); mu err (correct) med 0.0012642511201387263 max 0.001618395788568261; LS med 7.67e-04; tau med 0.0013251791887076148 max 0.0020308143887004526; traj med 0.01784524304910627
+   failure: seed 0 returned J=3 accepted=False delta 2.98e-02 rms 9.29e-02 mu 0.7467; samples/interval [2, 2, 4, 2], rms_LS 9.64e-03
+   failure: seed 2 returned J=2 accepted=False delta 1.02e+00 rms 5.10e-03 mu 0.7983; samples/interval [3, 3, 4, 0], rms_LS 5.17e-03
+   failure: seed 3 returned J=2 accepted=False delta 1.00e+00 rms 5.04e-03 mu 0.8006; samples/interval [4, 4, 2, 0], rms_LS 5.66e-03
+   seed 2: without delta_C/delta_D Algorithm 1 would return J=2; rejected only by the inequality checks: [{'J': 2, 'restart': 0, 'delta_eq': 0.0010896407072961704, 'C': 1.0217965226751495, 'D': 0.0, 'rms': 0.005099883256545333, 'mu': 0.7983184095794156}, {'J': 2, 'restart': 1, 'delta_eq': 0.0008710552885062786, 'C': 1.0219647376522119, 'D': 0.0, 'rms': 0.005100501147839786, 'mu': 0.7983213771096355}]
+   seed 3: without delta_C/delta_D Algorithm 1 would return J=2; rejected only by the inequality checks: [{'J': 2, 'restart': 0, 'delta_eq': 0.0013456107681870811, 'C': 1.0040252483083645, 'D': 0.0, 'rms': 0.005041131199450578, 'mu': 0.800560133543196}, {'J': 2, 'restart': 1, 'delta_eq': 0.0017306560421048401, 'C': 1.0042241487703463, 'D': 0.0, 'rms': 0.005023452535845007, 'mu': 0.8005124140466975}]
+K020_s0.010: 5/5 correct (0 wrong J, 0 none); mu err (correct) med 0.0013030592657066187 max 0.0019382621533803324; LS med 4.01e-04; tau med 0.0012893444739684456 max 0.004635444609542461; traj med 0.022930582000544864
+K040_s0.010: 5/5 correct (0 wrong J, 0 none); mu err (correct) med 0.0005097055782007365 max 0.0007292348544764016; LS med 3.62e-04; tau med 0.0007708630740186351 max 0.00207089858523668; traj med 0.012254611617064697
+K080_s0.010: 5/5 correct (0 wrong J, 0 none); mu err (correct) med 0.0003259596339262316 max 0.0006329188173499478; LS med 4.58e-04; tau med 0.0011581771446997902 max 0.002341450198333206; traj med 0.014114211389466213
+K160_s0.010: 5/5 correct (0 wrong J, 0 none); mu err (correct) med 0.00013615725293547598 max 0.0007676875806381656; LS med 2.86e-04; tau med 0.0006241815987237942 max 0.001709821985526716; traj med 0.009506172371085076
+K040_s0.000: 5/5 correct (0 wrong J, 0 none); mu err (correct) med 1.4696028802330119e-05 max 1.8399966704274462e-05; LS med 0.00e+00; tau med 8.657497539310555e-06 max 1.1951253223063674e-05; traj med 0.00016594478584280083
+K040_s0.005: 5/5 correct (0 wrong J, 0 none); mu err (correct) med 0.00021816830003085208 max 0.0003834791537633553; LS med 1.65e-04; tau med 0.00034284347897384215 max 0.0010891153791658947; traj med 0.006512060154106782
+K040_s0.020: 5/5 correct (0 wrong J, 0 none); mu err (correct) med 0.0006313158396722418 max 0.0015073310143493002; LS med 7.13e-04; tau med 0.001580893202027367 max 0.00395983772198516; traj med 0.02182810644918351
+K040_s0.050: 5/5 correct (0 wrong J, 0 none); mu err (correct) med 0.001511807507479368 max 0.0044353422953626875; LS med 1.71e-03; tau med 0.0036154446903453596 max 0.010577437167742065; traj med 0.04947416082841891

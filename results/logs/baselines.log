@@ -1,0 +1,21 @@
+[04:07:15] data: seed 0, K = 40, noise 0.05 m; tau* = [0.451524, 1.173961, 1.751912]
+[04:07:15] ours: Algorithm 1 with the default settings (J = 0, 1, ..., stop at the first accepted J)
+J=0 guards=(): loss 2.682e+04 delta 1.62e+01 (C 1.6e+01, D 0.0e+00) rms 7.48e+00 mu [0.5] reject [7s]
+J=1 guards=(0,): loss 8.298e+02 delta 3.66e+00 (C 3.7e+00, D 0.0e+00) rms 1.25e+00 mu [0.999999911137011] reject [9s]
+J=2 guards=(0, 0): loss 1.454e+01 delta 3.20e-01 (C 3.2e-01, D 0.0e+00) rms 1.90e-01 mu [0.8673563188264435] reject [11s]
+J=3 guards=(0, 0, 0): loss 1.264e+00 delta 1.43e-03 (C 0.0e+00, D 0.0e+00) rms 5.60e-02 mu [0.8015118075074794] ACCEPT [12s]
+[04:07:53] ours: J = 3, mu [0.8015118075074794], delta 1.43e-03, rms 5.60e-02; 11.9s (Algorithm 1: 38.7s)
+[04:07:53] data-only: cached
+[04:07:53] compliant_k1e4_w64d3_lf1e4: cached
+[04:07:53] compliant_k1e4_w64d3_lf1e2: cached
+[04:07:53] compliant_k1e4_w64d3_lf1e0: cached
+[04:07:53] flow weight with the best data fit at k = 10000: 1
+[04:07:53] compliant_k1e3_w64d3_lf1e0: cached
+[04:07:53] evaluating
+[04:07:54] compliant ODE k=10000 at mu*: rel L2 q 1.405e-01 v 6.668e-01, onsets [0.45152, 1.20075, 1.80144], rms 1.55 noise; output-error fit mu 0.77719 rms 1.20
+[04:07:54] compliant ODE k=1000 at mu*: rel L2 q 3.884e-01 v 1.088e+00, onsets [0.45152, 1.26142, 1.9142], rms 4.22 noise; output-error fit mu 0.72519 rms 3.52
+[04:07:54] compliant_k1e4_w64d3_lf1e4: rms 3.15 noise, mu 0.50143, onsets 0 (max err None), rel L2 q 4.652e-01 v 2.389e+00, int|e| 1.153e+01, q_min 0.0000
+[04:07:54] compliant_k1e4_w64d3_lf1e2: rms 3.58 noise, mu 0.50247, onsets 0 (max err None), rel L2 q 5.536e-01 v 2.658e+00, int|e| 1.395e+01, q_min 0.0000
+[04:07:55] compliant_k1e4_w64d3_lf1e0: rms 2.19 noise, mu 0.50046, onsets 0 (max err None), rel L2 q 2.703e-01 v 2.504e+00, int|e| 1.372e+01, q_min 0.0000
+[04:07:55] compliant_k1e3_w64d3_lf1e0: rms 2.65 noise, mu 0.50068, onsets 0 (max err None), rel L2 q 3.915e-01 v 2.510e+00, int|e| 1.363e+01, q_min 0.0000
+[04:07:55] done: /Users/shivanshutripathi/Disassembly_Journal_New_2/code/results/baselines.json; total 40s

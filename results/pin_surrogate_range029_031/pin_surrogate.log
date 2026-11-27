@@ -1,0 +1,14 @@
+22:06:10 exp_pin_surrogate: mu_k in (0.29, 0.31), 11 training values, 80346 parameters; march {'n_adam': 3000, 'n_lbfgs': 2000}, joint 0
+22:07:32 march 1/9: first zero of the guard at u = None, loss 1.160e-06; tau_1 at mu_k = lo, mid, hi: [0.461  0.461  0.4609] [82 s]
+22:08:59 march 2/9: first zero of the guard at u = None, loss 1.988e-05; tau_2 at mu_k = lo, mid, hi: [0.4772 0.4771 0.4771] [87 s]
+22:10:19 march 3/9: first zero of the guard at u = None, loss 3.662e-06; tau_3 at mu_k = lo, mid, hi: [0.7524 0.7346 0.7175] [80 s]
+22:11:22 march 4/9: first zero of the guard at u = None, loss 4.315e-05; tau_4 at mu_k = lo, mid, hi: [0.7685 0.7508 0.7337] [64 s]
+22:12:25 march 5/9: first zero of the guard at u = None, loss 7.000e-06; tau_5 at mu_k = lo, mid, hi: [1.0427 1.0088 0.9737] [63 s]
+22:13:40 march 6/9: first zero of the guard at u = 0.9651711477851189, loss 6.930e-05; tau_6 at mu_k = lo, mid, hi: [1.0588 1.025  0.99  ] [75 s]
+22:14:51 march 7/9: first zero of the guard at u = None, loss 3.142e-04; tau_7 at mu_k = lo, mid, hi: [1.3245 1.2875 1.2252] [72 s]
+22:16:07 march 8/9: first zero of the guard at u = 0.604618683481969, loss 1.794e-03; tau_8 at mu_k = lo, mid, hi: [1.331  1.2957 1.2366] [75 s]
+22:16:38 march 9/9: first zero of the guard at u = None, loss 1.014e+00; tau_8 at mu_k = lo, mid, hi: [1.331  1.2957 1.2366] [31 s]
+22:16:41 after the march, mu_k = 0.29: delta 2.049e-02 (flow 2.0e-02, jump 4.6e-04, guard 1.6e-04, C 1.3e-04), tau_err 0.009659031383415062, rel L2 y 1.62e-01 v 1.20e+00
+22:16:41 after the march, mu_k = 0.3: delta 5.560e-02 (flow 5.6e-02, jump 5.7e-04, guard 2.5e-04, C 9.1e-06), tau_err 0.0051593487973007335, rel L2 y 9.67e-02 v 7.34e-01
+22:16:41 after the march, mu_k = 0.31: delta 1.637e-01 (flow 1.6e-01, jump 7.2e-04, guard 3.3e-04, C 2.2e-05), tau_err 0.005297555948311494, rel L2 y 8.36e-02 v 6.89e-01
+22:17:11 report (final): on the training range delta 1.34e-02 to 1.64e-01 (0/21 below the tolerance), tau_err max 0.009659031383415062, median 0.003572416701262293, rel L2 y max 0.16165718339263727, v max 1.2004778878391484; query 27 ms

@@ -1,0 +1,13 @@
+21:51:50 exp_pin_surrogate: mu_k in (0.29, 0.31), 11 training values, 80346 parameters; march {'n_adam': 3000, 'n_lbfgs': 2000}, joint 0
+21:52:51 march 1/9: first zero of the guard at u = None, loss 3.344e-07; tau_1 at mu_k = lo, mid, hi: [0.5943 0.5941 0.594 ] [61 s]
+21:53:48 march 2/9: first zero of the guard at u = None, loss 2.618e-05; tau_2 at mu_k = lo, mid, hi: [0.6107 0.6106 0.6105] [58 s]
+21:55:03 march 3/9: first zero of the guard at u = None, loss 2.905e-05; tau_3 at mu_k = lo, mid, hi: [0.8865 0.8672 0.8485] [75 s]
+21:56:45 march 4/9: first zero of the guard at u = 0.9968994306103262, loss 7.766e-03; tau_4 at mu_k = lo, mid, hi: [0.9033 0.8833 0.8647] [102 s]
+21:58:32 march 5/9: first zero of the guard at u = None, loss 4.986e-04; tau_5 at mu_k = lo, mid, hi: [1.1759 1.1363 1.096 ] [107 s]
+22:00:15 march 6/9: first zero of the guard at u = 0.9505895458109247, loss 2.089e-02; tau_6 at mu_k = lo, mid, hi: [1.1928 1.1524 1.1121] [103 s]
+22:01:58 march 7/9: first zero of the guard at u = None, loss 2.290e-03; tau_7 at mu_k = lo, mid, hi: [1.4572 1.4154 1.3351] [103 s]
+22:04:32 march 8/9: first zero of the guard at u = 0.5777544609072932, loss 6.782e-03; tau_8 at mu_k = lo, mid, hi: [1.4638 1.4236 1.3467] [154 s]
+22:05:36 march 9/9: first zero of the guard at u = None, loss 1.486e+00; tau_8 at mu_k = lo, mid, hi: [1.4638 1.4236 1.3467] [64 s]
+22:05:42 after the march, mu_k = 0.29: delta 6.282e-02 (flow 6.3e-02, jump 1.4e-03, guard 4.3e-04, C 3.8e-05), tau_err 0.017702526638110117, rel L2 y 1.92e-01 v 1.49e+00
+22:05:42 after the march, mu_k = 0.3: delta 5.608e-02 (flow 5.6e-02, jump 4.3e-04, guard 3.1e-04, C 2.9e-05), tau_err 0.01056526743390429, rel L2 y 1.71e-01 v 1.32e+00
+22:05:42 after the march, mu_k = 0.31: delta 2.294e-01 (flow 2.3e-01, jump 1.2e-03, guard 4.4e-04, C 2.0e-04), tau_err 0.0076780015549113845, rel L2 y 1.03e-01 v 8.38e-01

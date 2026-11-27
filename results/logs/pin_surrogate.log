@@ -1,0 +1,15 @@
+22:54:50 exp_pin_surrogate: mu_k in (0.295, 0.305), 11 training values, 77978 parameters; march {'n_adam': 3000, 'n_lbfgs': 3000}, joint 10000
+22:56:55 march 1/9 (S): guard vanishes inside the guess for 11 values, loss 2.436e-06; tau_1 at mu_k = lo, mid, hi: [0.46094 0.46095 0.46096] [124 s]
+22:58:24 march 2/9 (K): guard vanishes inside the guess for 0 values, loss 2.267e-05; tau_2 at mu_k = lo, mid, hi: [0.47711 0.47714 0.47716] [89 s]
+23:00:30 march 3/9 (S): guard vanishes inside the guess for 11 values, loss 1.386e-06; tau_3 at mu_k = lo, mid, hi: [0.74338 0.73473 0.72614] [126 s]
+23:01:57 march 4/9 (K): guard vanishes inside the guess for 0 values, loss 2.481e-05; tau_4 at mu_k = lo, mid, hi: [0.75955 0.75092 0.74234] [87 s]
+23:04:06 march 5/9 (S): guard vanishes inside the guess for 11 values, loss 2.179e-06; tau_5 at mu_k = lo, mid, hi: [1.0258  1.00852 0.9913 ] [129 s]
+23:05:28 march 6/9 (K): guard vanishes inside the guess for 0 values, loss 6.981e-05; tau_6 at mu_k = lo, mid, hi: [1.04197 1.0247  1.0075 ] [82 s]
+23:07:33 march 7/9 (S): guard vanishes inside the guess for 11 values, loss 4.341e-05; tau_7 at mu_k = lo, mid, hi: [1.308   1.28232 1.25654] [125 s]
+23:09:36 march 8/9 (K): guard vanishes inside the guess for 11 values, loss 3.241e-04; tau_8 at mu_k = lo, mid, hi: [1.3153  1.29074 1.26622] [123 s]
+23:10:23 march 9/9 (R): guard vanishes inside the guess for 0 values, loss 2.495e-02; tau_8 at mu_k = lo, mid, hi: [1.3153  1.29074 1.26622] [47 s]
+23:10:27 after the march, mu_k = 0.295: delta 2.314e-03 (flow 2.3e-03, jump 2.0e-04, guard 7.4e-05, C 1.3e-05), tau_err 0.00022524074296659258, rel L2 y 3.44e-03 v 3.13e-02
+23:10:27 after the march, mu_k = 0.3: delta 4.327e-03 (flow 4.3e-03, jump 4.0e-04, guard 3.3e-05, C 3.3e-05), tau_err 1.562573406421741e-05, rel L2 y 5.70e-04 v 4.56e-03
+23:10:27 after the march, mu_k = 0.305: delta 1.436e-02 (flow 1.4e-02, jump 3.1e-04, guard 2.8e-05, C 2.8e-05), tau_err 0.00012805780897173769, rel L2 y 2.94e-03 v 2.59e-02
+23:24:51 joint training: 10697 evaluations, loss 3.222e-01 -> 6.710e-02 [864 s]
+23:26:05 report (final): on the training range delta 1.03e-03 to 9.28e-03 (41/41 below the tolerance), tau_err max 0.0002988660061458148, median 7.017521842000995e-05, rel L2 y max 0.00418554191804259, v max 0.03374219728296369; query 39 ms
