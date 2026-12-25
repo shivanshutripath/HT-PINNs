@@ -1,0 +1,95 @@
+[ball seed 0] local: e = 0.8000, impacts 4, cost 0.9967, 48 sims | multistart: e = 0.8000, impacts 4, max tau err 1.2241409465398867 ms, cost 0.9967, 652 sims, 15/15 starts at the best
+saved /Users/shivanshutripathi/Library/CloudStorage/Dropbox/Maziar/Funded Project Maziar/PINNs hybrid/Rebuttal+Paper/code_revision/model_based/results/ball_seed0.json
+[ball seed 1] local: e = 0.8000, impacts 4, cost 0.6835, 48 sims | multistart: e = 0.8000, impacts 4, max tau err 1.3781960350232048 ms, cost 0.6835, 708 sims, 15/15 starts at the best
+saved /Users/shivanshutripathi/Library/CloudStorage/Dropbox/Maziar/Funded Project Maziar/PINNs hybrid/Rebuttal+Paper/code_revision/model_based/results/ball_seed1.json
+[ball seed 2] local: e = 0.7999, impacts 4, cost 0.7802, 52 sims | multistart: e = 0.7999, impacts 4, max tau err 1.8634346324917783 ms, cost 0.7802, 692 sims, 15/15 starts at the best
+saved /Users/shivanshutripathi/Library/CloudStorage/Dropbox/Maziar/Funded Project Maziar/PINNs hybrid/Rebuttal+Paper/code_revision/model_based/results/ball_seed2.json
+[pin validate] events [0.59426, 0.61074, 0.86829, 0.88441, 1.13662, 1.15274, 1.40496, 1.41351] sequence SKSKSKSKR (reference SKSKSKSKR), errors (ms) [-3.238, -3.759, -15.71, -16.591, -33.879, -34.76, -52.041, -50.492], rel L2 delta 0.3186, v 1.545, 1.04 ms CPU per simulation
+saved /Users/shivanshutripathi/Library/CloudStorage/Dropbox/Maziar/Funded Project Maziar/PINNs hybrid/Rebuttal+Paper/code_revision/model_based/results/pin_validation.json
+[pin seed 0 least_squares_local] mu_s 0.44412, mu_k 0.33311, delta0 -388.71 um, 10 events SKSKSKSKSKR, max event err None ms, cost 672.21, 722 sims, 1.5 s wall / 0.7 s CPU
+saved /Users/shivanshutripathi/Library/CloudStorage/Dropbox/Maziar/Funded Project Maziar/PINNs hybrid/Rebuttal+Paper/code_revision/model_based/results/pin_seed0_ls.json
+[pin seed 0 nelder_mead_local] mu_s 0.42851, mu_k 0.33801, delta0 -433.68 um, 12 events SKSKSKSKSKSKR, max event err None ms, cost 643.94, 405 sims, 0.8 s wall / 0.4 s CPU
+saved /Users/shivanshutripathi/Library/CloudStorage/Dropbox/Maziar/Funded Project Maziar/PINNs hybrid/Rebuttal+Paper/code_revision/model_based/results/pin_seed0_nm.json
+[pin seed 0 grid_then_least_squares] mu_s 0.45194, mu_k 0.29964, delta0 -53.05 um, 8 events SKSKSKSKR, max event err 0.41529568649822934 ms, cost 0.26408, 3215 sims, 11.4 s wall / 7.9 s CPU
+saved /Users/shivanshutripathi/Library/CloudStorage/Dropbox/Maziar/Funded Project Maziar/PINNs hybrid/Rebuttal+Paper/code_revision/model_based/results/pin_seed0_grid.json
+[pin seed 1 least_squares_local] mu_s 0.44409, mu_k 0.33308, delta0 -389.33 um, 10 events SKSKSKSKSKR, max event err None ms, cost 672.01, 429 sims, 0.6 s wall / 0.4 s CPU
+saved /Users/shivanshutripathi/Library/CloudStorage/Dropbox/Maziar/Funded Project Maziar/PINNs hybrid/Rebuttal+Paper/code_revision/model_based/results/pin_seed1_ls.json
+[pin seed 1 nelder_mead_local] mu_s 0.42850, mu_k 0.33801, delta0 -436.00 um, 12 events SKSKSKSKSKSKR, max event err None ms, cost 643.74, 426 sims, 0.7 s wall / 0.4 s CPU
+saved /Users/shivanshutripathi/Library/CloudStorage/Dropbox/Maziar/Funded Project Maziar/PINNs hybrid/Rebuttal+Paper/code_revision/model_based/results/pin_seed1_nm.json
+[pin seed 1 grid_then_least_squares] mu_s 0.45190, mu_k 0.29963, delta0 -54.06 um, 8 events SKSKSKSKR, max event err 0.39694040833804234 ms, cost 0.27404, 3289 sims, 11.6 s wall / 7.9 s CPU
+saved /Users/shivanshutripathi/Library/CloudStorage/Dropbox/Maziar/Funded Project Maziar/PINNs hybrid/Rebuttal+Paper/code_revision/model_based/results/pin_seed1_grid.json
+[pin seed 2 least_squares_local] mu_s 0.44406, mu_k 0.33306, delta0 -389.86 um, 10 events SKSKSKSKSKR, max event err None ms, cost 670.57, 559 sims, 0.8 s wall / 0.5 s CPU
+saved /Users/shivanshutripathi/Library/CloudStorage/Dropbox/Maziar/Funded Project Maziar/PINNs hybrid/Rebuttal+Paper/code_revision/model_based/results/pin_seed2_ls.json
+[pin seed 2 nelder_mead_local] mu_s 0.42849, mu_k 0.33800, delta0 -436.73 um, 12 events SKSKSKSKSKSKR, max event err None ms, cost 643.16, 451 sims, 0.5 s wall / 0.4 s CPU
+saved /Users/shivanshutripathi/Library/CloudStorage/Dropbox/Maziar/Funded Project Maziar/PINNs hybrid/Rebuttal+Paper/code_revision/model_based/results/pin_seed2_nm.json
+[pin seed 2 grid_then_least_squares] mu_s 0.45188, mu_k 0.29956, delta0 -54.03 um, 8 events SKSKSKSKR, max event err 0.4274915337916241 ms, cost 0.28026, 3220 sims, 11.2 s wall / 7.7 s CPU
+saved /Users/shivanshutripathi/Library/CloudStorage/Dropbox/Maziar/Funded Project Maziar/PINNs hybrid/Rebuttal+Paper/code_revision/model_based/results/pin_seed2_grid.json
+[pin landscape] 41 grid-local minima (41 with mu_s > mu_k); along mu_s at mu_k = 0.30: 38 changes of the event sequence, 30 of them cost jumps
+   mu_s = 0.3056295: SKSKSKSKR -> SKSKSKSKSKR  cost 1853 -> 1853.2
+   mu_s = 0.3061200: SKSKSKSKSKSKSKR -> SKSKSKSKSKSKSKSKR  cost 1849 -> 1841.3
+   mu_s = 0.3072920: SKSKSKSKSKSKSKSKSKSKSKSK -> SKSKSKSKSKSKSKSKSKSKSKSK  cost 1933.2 -> 1938.3
+   mu_s = 0.3080510: SKSKSKSKSKSKSKSKSKSKSKSK -> SKSKSKSKSKSKSKSKSKSKSKSK  cost 1820.4 -> 1846.3
+   mu_s = 0.3091492: SKSKSKSKSKSKSKSKSKSKSKSK -> SKSKSKSKSKSKSKSKSKSKSKSK  cost 1669.9 -> 1724.2
+   mu_s = 0.3103277: SKSKSKSKSKSKSKSKSKSKSKSK -> SKSKSKSKSKSKSKSKSKSKSKSK  cost 1847.9 -> 1604.7
+   mu_s = 0.3111739: SKSKSKSKSKSKSKSKSKSKSKSK -> SKSKSKSKSKSKSKSKSKSKSKSK  cost 1951.3 -> 1955.9
+   mu_s = 0.3142730: SKSKSKSKSKSKSKSKSKSKSKSK -> SKSKSKSKSKSKSKSKSKSKSKSK  cost 1848.5 -> 1819.9
+   mu_s = 0.3154045: SKSKSKSKSKSKSKSKSKSKSKSK -> SKSKSKSKSKSKSKSKSKSKSKSK  cost 1417.3 -> 1978.9
+   mu_s = 0.3165054: SKSKSKSKSKSKSKSKSKSKSKSK -> SKSKSKSKSKSKSKSKSKSKSKSK  cost 1937.4 -> 1942.8
+   mu_s = 0.3171911: SKSKSKSKSKSKSKSKSKSKSKSK -> SKSKSKSKSKSKSKSKSKSKSKSK  cost 1947.8 -> 1834.1
+   mu_s = 0.3180792: SKSKSKSKSKSKSKSKSKSKSKSK -> SKSKSKSKSKSKSKSKSKSKSKSK  cost 1768.5 -> 1898.8
+   mu_s = 0.3222565: SKSKSKSKSKSKSKSKSKSKSKSK -> SKSKSKSKSKSKSKSKSKSKSKSK  cost 1432 -> 2046.4
+   mu_s = 0.3235619: SKSKSKSKSKSKSKSKSKSKSKSK -> SKSKSKSKSKSKSKSKSKSKSKSK  cost 1405.1 -> 1833.6
+   mu_s = 0.3256427: SKSKSKSKSKSKSKSKSKSKSKSK -> SKSKSKSKSKSKSKSKSKSKSKSK  cost 1868.4 -> 1975.4
+   mu_s = 0.3261411: SKSKSKSKSKSKSKSKSKSKSKSK -> SKSKSKSKSKSKSKSKSKSKSKSK  cost 1836.3 -> 1407.1
+   mu_s = 0.3272183: SKSKSKSKSKSKSKSKSKSKSKSK -> SKSKSKSKSKSKSKSKSKSKSKSK  cost 1946.2 -> 2097.9
+   mu_s = 0.3290064: SKSKSKSKSKSKSKSKSKSKR -> SKSKSKSKSKSKSKSKSKSKSKSK  cost 1929.2 -> 1599.5
+   mu_s = 0.3332606: SKSKSKSKSKSKSKSKSKSKSKSK -> SKSKSKSKSKSKSKSKSKSKSKSK  cost 962.31 -> 2245.9
+   mu_s = 0.3358800: SKSKSKSKSKSKSKSKSKSKSKSK -> SKSKSKSKSKSKSKSKSKSKSKSK  cost 818.97 -> 2301
+   mu_s = 0.3391151: SKSKSKSKSKSKSKSKSKSKSKSK -> SKSKSKSKSKSKSKSKSKSKSKR  cost 717.29 -> 2356.8
+   mu_s = 0.3483525: SKSKSKSKSKSKSKSKSKSKSKR -> SKSKSKSKSKSKSKSKSKSKR  cost 691.87 -> 2395.8
+   mu_s = 0.3529232: SKSKSKSKSKSKSKSKSKSKR -> SKSKSKSKSKSKSKSKSKR  cost 777.48 -> 2472.1
+   mu_s = 0.3596669: SKSKSKSKSKSKSKSKSKR -> SKSKSKSKSKSKSKSKR  cost 854.32 -> 2558.7
+   mu_s = 0.3673943: SKSKSKSKSKSKSKSKR -> SKSKSKSKSKSKSKR  cost 967.27 -> 2717.7
+   mu_s = 0.3855481: SKSKSKSKSKSKSKR -> SKSKSKSKSKSKR  cost 1145 -> 2981.4
+   mu_s = 0.4039252: SKSKSKSKSKSKR -> SKSKSKSKSKR  cost 1345.7 -> 3304.5
+   mu_s = 0.4309451: SKSKSKSKSKR -> SKSKSKSKSK  cost 1687.1 -> 1687.1
+   mu_s = 0.4333459: SKSKSKSKSK -> SKSKSKSKS  cost 1700.8 -> 1700.8
+   mu_s = 0.4341091: SKSKSKSKS -> SKSKSKSKR  cost 1698.4 -> 3893.3
+   mu_s = 0.4568735: SKSKSKSKR -> SKSKSKSK  cost 799.91 -> 799.91
+   mu_s = 0.4650935: SKSKSKSK -> SKSKSKS  cost 1102.3 -> 1102.3
+   mu_s = 0.4749018: SKSKSKS -> SKSKSKR  cost 1530.8 -> 4020.8
+   mu_s = 0.5329541: SKSKSKR -> SKSKSK  cost 2469 -> 2469
+   mu_s = 0.5420592: SKSKSK -> SKSKS  cost 2484.8 -> 2484.8
+   mu_s = 0.5664373: SKSKS -> SKSKR  cost 2564.7 -> 5420.3
+   mu_s = 0.6833114: SKSKR -> SKSK  cost 5115.1 -> 5115.1
+   mu_s = 0.7000568: SKSK -> SKS  cost 5073.8 -> 5073.8
+saved /Users/shivanshutripathi/Library/CloudStorage/Dropbox/Maziar/Funded Project Maziar/PINNs hybrid/Rebuttal+Paper/code_revision/model_based/results/pin_landscape_seed0.json
+[pin valley seed 0] width of the cost < 1 / < 10 / < 100 region: mu_s: 0/2e-05/9e-05; mu_k: 2e-05/6e-05/0.00027; delta0: 2e-07/8e-07/3e-06
+saved /Users/shivanshutripathi/Library/CloudStorage/Dropbox/Maziar/Funded Project Maziar/PINNs hybrid/Rebuttal+Paper/code_revision/model_based/results/pin_valley_seed0.json
+[pin basin seed 0] 7/43 starts reach cost < 1 (theta*: False, HT-PINN estimate: False, grid minima: 7/41)
+saved /Users/shivanshutripathi/Library/CloudStorage/Dropbox/Maziar/Funded Project Maziar/PINNs hybrid/Rebuttal+Paper/code_revision/model_based/results/pin_basin_seed0.json
+saved /Users/shivanshutripathi/Library/CloudStorage/Dropbox/Maziar/Funded Project Maziar/PINNs hybrid/Rebuttal+Paper/code_revision/model_based/results/summary.json
+
+BALL (per seed): method  e  impacts  max tau err (ms)  cost  n_sim  wall (s)  cpu (s)
+  seed 0 local      e=0.80003 J=4 tau_err=1.2241409144140292 cost=0.9967 n_sim=48 wall=0.011 cpu=0.011
+  seed 0 multistart e=0.80003 J=4 tau_err=1.2241409465398867 cost=0.9967 n_sim=652 wall=0.200 cpu=0.119
+  seed 0 HT-PINN    e=0.80031 J=4 tau_err=1.809 data=1.022 seconds=253.5 (15 trainings)
+  seed 1 local      e=0.79996 J=4 tau_err=1.3782121959304838 cost=0.6835 n_sim=48 wall=0.017 cpu=0.012
+  seed 1 multistart e=0.79996 J=4 tau_err=1.3781960350232048 cost=0.6835 n_sim=708 wall=0.195 cpu=0.125
+  seed 1 HT-PINN    e=0.79984 J=4 tau_err=0.4055 data=0.6747 seconds=226.6 (15 trainings)
+  seed 2 local      e=0.79993 J=4 tau_err=1.863434483791948 cost=0.7802 n_sim=52 wall=0.017 cpu=0.017
+  seed 2 multistart e=0.79993 J=4 tau_err=1.8634346324917783 cost=0.7802 n_sim=692 wall=0.195 cpu=0.140
+  seed 2 HT-PINN    e=0.79800 J=4 tau_err=1.163 data=0.7814 seconds=228.2 (15 trainings)
+
+PIN (per seed and method)
+  seed 0 least_squares_local      mu_s=0.44412 mu_k=0.33311 events=10 SKSKSKSKSKR err=None cost=672.21 n_sim=722 wall=1.5 cpu=0.7
+  seed 0 nelder_mead_local        mu_s=0.42851 mu_k=0.33801 events=12 SKSKSKSKSKSK err=None cost=643.94 n_sim=405 wall=0.8 cpu=0.4
+  seed 0 grid_then_least_squares  mu_s=0.45194 mu_k=0.29964 events=8 SKSKSKSKR err=0.41529568649822934 cost=0.26408 n_sim=3215 wall=11.4 cpu=7.9
+  seed 1 least_squares_local      mu_s=0.44409 mu_k=0.33308 events=10 SKSKSKSKSKR err=None cost=672.01 n_sim=429 wall=0.6 cpu=0.4
+  seed 1 nelder_mead_local        mu_s=0.42850 mu_k=0.33801 events=12 SKSKSKSKSKSK err=None cost=643.74 n_sim=426 wall=0.7 cpu=0.4
+  seed 1 grid_then_least_squares  mu_s=0.45190 mu_k=0.29963 events=8 SKSKSKSKR err=0.39694040833804234 cost=0.27404 n_sim=3289 wall=11.6 cpu=7.9
+  seed 2 least_squares_local      mu_s=0.44406 mu_k=0.33306 events=10 SKSKSKSKSKR err=None cost=670.57 n_sim=559 wall=0.8 cpu=0.5
+  seed 2 nelder_mead_local        mu_s=0.42849 mu_k=0.33800 events=12 SKSKSKSKSKSK err=None cost=643.16 n_sim=451 wall=0.5 cpu=0.4
+  seed 2 grid_then_least_squares  mu_s=0.45188 mu_k=0.29956 events=8 SKSKSKSKR err=0.4274915337916241 cost=0.28026 n_sim=3220 wall=11.2 cpu=7.7
+  HT-PINN mu_s=0.44949 mu_k=0.30523 err=1.121 data=2.019 wall=398.9 s on 7 processes
+DONE ALL

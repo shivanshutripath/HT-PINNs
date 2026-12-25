@@ -1,0 +1,19 @@
+[21:19:13] start lam1_s0 (pid 99764): {'kind': 'alg1', 'seed': 0, 'sigma': 0.01, 'K': 50, 'weights': [1.0, 1.0, 1.0], 'init': 'dp'}
+J = 0  flight  restart 0: loss 5.463e+04 (17 s)
+J = 0  flight  restart 1: loss 5.463e+04 (17 s)
+J = 0  flight  restart 2: loss 5.463e+04 (16 s)
+J = 1  flight -impact->   restart 0: loss 4.169e+03 (29 s)
+J = 1  flight -impact->   restart 1: loss 4.139e+03 (30 s)
+J = 1  flight -impact->   restart 2: loss 4.139e+03 (33 s)
+J = 2  flight -impact->  -impact->   restart 0: loss 1.186e+03 (41 s)
+J = 2  flight -impact->  -impact->   restart 1: loss 1.259e+03 (42 s)
+J = 2  flight -impact->  -impact->   restart 2: loss 1.186e+03 (42 s)
+J = 3  flight -impact->  -impact->  -impact->   restart 0: loss 1.142e+02 (55 s)
+J = 3  flight -impact->  -impact->  -impact->   restart 1: loss 1.142e+02 (54 s)
+J = 3  flight -impact->  -impact->  -impact->   restart 2: loss 1.142e+02 (58 s)
+J = 4  flight -impact->  -impact->  -impact->  -impact->   restart 0: loss 1.028e+00 (66 s)
+J = 4  flight -impact->  -impact->  -impact->  -impact->   restart 1: loss 1.027e+00 (43 s)
+J = 4  flight -impact->  -impact->  -impact->  -impact->   restart 2: loss 1.076e+00 (36 s)
+Algorithm 1 stops at J = 4: loss 1.027e+00 < tol 1.0e+01
+[21:28:53] done lam1_s0 in 580 s
+[21:28:53] worker 99764 finished

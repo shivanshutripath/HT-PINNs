@@ -1,0 +1,7 @@
+[ht_J0_64] stored 18.59 (reproduced: True), after 10000 more evaluations: 0.3401 {'data': 0.317, 'flow': 0.023, 'guard': 0.0, 'reset': 0.0}; flow on 576/piece 470.8, on 2960/piece 473.2; theta err % {'mu_s': 67.14, 'mu_k': -20.0} (44 s; 68 s elapsed)
+[ht_J0_256] stored 61.12 (reproduced: True), after 10000 more evaluations: 22.88 {'data': 8.991, 'flow': 13.887, 'guard': 0.0, 'reset': 0.0}; flow on 576/piece 81.87, on 2960/piece 65.27; theta err % {'mu_s': 76.47, 'mu_k': -20.0} (51 s; 79 s elapsed)
+[ht_J6_64] stored 14.81 (reproduced: True), after 10000 more evaluations: 4.721 {'data': 2.363, 'flow': 2.339, 'guard': 0.017, 'reset': 0.002}; flow on 576/piece 28.42, on 2960/piece 28.42; theta err % {'mu_s': -0.1, 'mu_k': 3.84} (180 s; 274 s elapsed)
+[ht_J8_64] stored 3.756 (reproduced: True), after 10000 more evaluations: 0.9177 {'data': 0.599, 'flow': 0.316, 'guard': 0.002, 'reset': 0.0}; flow on 576/piece 0.3154, on 2960/piece 0.3154; theta err % {'mu_s': -0.18, 'mu_k': 0.32} (229 s; 343 s elapsed)
+[ht_J6_256] stored 14.69 (reproduced: True), after 10000 more evaluations: 6.528 {'data': 3.091, 'flow': 3.429, 'guard': 0.005, 'reset': 0.004}; flow on 576/piece 3.428, on 2960/piece 3.428; theta err % {'mu_s': -0.16, 'mu_k': 4.63} (228 s; 343 s elapsed)
+[one_fixed_warm] stored 123.9 (reproduced: True), after 10000 more evaluations: 16.05 {'data': 0.988, 'flow': 14.628, 'guard': 0.439, 'reset': 0.0}; flow on 576/piece 15.55, on 2960/piece 15.56; theta err % {'mu_s': -3.21, 'mu_k': -0.18} (252 s; 532 s elapsed)
+done in 533 s

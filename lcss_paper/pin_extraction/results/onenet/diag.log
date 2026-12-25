@@ -1,0 +1,21 @@
+15 diagnostic trainings on 7 processes
+  [fixed_warm] r=0: loss 163.7 {'data': 49.616, 'flow': 100.425, 'guard': 13.617, 'reset': 0.0} theta err % {'mu_s': -11.94, 'mu_k': 12.11} max event err 0.0 ms, v err 71.3 % (279 s; 280 s elapsed)
+  [warm] r=1: loss 257.5 {'data': 120.989, 'flow': 106.81, 'guard': 29.749, 'reset': 0.0} theta err % {'mu_s': -13.33, 'mu_k': 3.03} max event err 11.1 ms, v err 76.2 % (281 s; 283 s elapsed)
+  [long] r=2: loss 709.3 {'data': 679.663, 'flow': 22.399, 'guard': 7.239, 'reset': 0.0} theta err % {'mu_s': -21.35, 'mu_k': 26.9} max event err 316.5 ms, v err 97.7 % (299 s; 300 s elapsed)
+  [warm] r=0: loss 169.7 {'data': 63.769, 'flow': 104.149, 'guard': 1.764, 'reset': 0.0} theta err % {'mu_s': -7.28, 'mu_k': 24.19} max event err 16.8 ms, v err 76.6 % (333 s; 334 s elapsed)
+  [long] r=1: loss 482.3 {'data': 440.206, 'flow': 29.537, 'guard': 12.572, 'reset': 0.0} theta err % {'mu_s': -18.92, 'mu_k': 36.47} max event err 118.8 ms, v err 95.2 % (339 s; 340 s elapsed)
+  [warm] r=2: loss 161.4 {'data': 61.591, 'flow': 94.847, 'guard': 4.943, 'reset': 0.0} theta err % {'mu_s': -9.66, 'mu_k': 17.43} max event err 14.2 ms, v err 74.5 % (349 s; 351 s elapsed)
+  [fixed] r=0: loss 1031 {'data': 820.043, 'flow': 197.625, 'guard': 12.933, 'reset': 0.0} theta err % {'mu_s': -27.32, 'mu_k': 12.72} max event err 0.0 ms, v err 99.0 % (65 s; 366 s elapsed)
+  [fixed] r=1: loss 1039 {'data': 832.587, 'flow': 193.02, 'guard': 13.431, 'reset': 0.0} theta err % {'mu_s': -28.08, 'mu_k': 13.01} max event err 0.0 ms, v err 98.7 % (63 s; 398 s elapsed)
+  [fixed] r=2: loss 1038 {'data': 832.599, 'flow': 193.318, 'guard': 12.078, 'reset': 0.0} theta err % {'mu_s': -28.01, 'mu_k': 13.08} max event err 0.0 ms, v err 98.2 % (62 s; 403 s elapsed)
+  [long] r=0: loss 456 {'data': 409.031, 'flow': 30.72, 'guard': 16.234, 'reset': 0.0} theta err % {'mu_s': -20.43, 'mu_k': 34.22} max event err 131.4 ms, v err 92.1 % (422 s; 423 s elapsed)
+  [ht_fixed] r=0: loss 3.68 {'data': 1.784, 'flow': 1.872, 'guard': 0.019, 'reset': 0.005} theta err % {'mu_s': -0.71, 'mu_k': 1.0} max event err 0.0 ms, v err 4.9 % (91 s; 443 s elapsed)
+  [ht_fixed] r=1: loss 4.03 {'data': 1.842, 'flow': 2.173, 'guard': 0.008, 'reset': 0.007} theta err % {'mu_s': -1.06, 'mu_k': 0.83} max event err 0.0 ms, v err 5.6 % (85 s; 451 s elapsed)
+  [fixed_warm] r=2: loss 477.6 {'data': 148.647, 'flow': 269.793, 'guard': 59.197, 'reset': 0.0} theta err % {'mu_s': -18.06, 'mu_k': -16.33} max event err 0.0 ms, v err 83.6 % (182 s; 465 s elapsed)
+  [ht_fixed] r=2: loss 3.588 {'data': 1.697, 'flow': 1.878, 'guard': 0.006, 'reset': 0.006} theta err % {'mu_s': -0.78, 'mu_k': 0.89} max event err 0.0 ms, v err 4.7 % (73 s; 471 s elapsed)
+  [fixed_warm] r=1: loss 123.9 {'data': 38.783, 'flow': 73.08, 'guard': 12.039, 'reset': 0.0} theta err % {'mu_s': -11.27, 'mu_k': 8.99} max event err 0.0 ms, v err 60.2 % (220 s; 502 s elapsed)
+[fixed] best of 3: loss 1031, theta err % {'mu_s': -27.32, 'mu_k': 12.72}, max event err 0.0 ms, v err 99.0 %
+[warm] best of 3: loss 161.4, theta err % {'mu_s': -9.66, 'mu_k': 17.43}, max event err 14.2 ms, v err 74.5 %
+[fixed_warm] best of 3: loss 123.9, theta err % {'mu_s': -11.27, 'mu_k': 8.99}, max event err 0.0 ms, v err 60.2 %
+[long] best of 3: loss 456, theta err % {'mu_s': -20.43, 'mu_k': 34.22}, max event err 131.4 ms, v err 92.1 %
+[ht_fixed] best of 3: loss 3.588, theta err % {'mu_s': -0.78, 'mu_k': 0.89}, max event err 0.0 ms, v err 4.7 %

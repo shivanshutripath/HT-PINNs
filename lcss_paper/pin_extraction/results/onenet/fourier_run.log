@@ -1,0 +1,12 @@
+[fourier true] r=2: loss 7.459 {'data': 0.805, 'flow': 6.361, 'guard': 0.294, 'reset': 0.0} theta err % {'mu_s': -3.19, 'mu_k': -4.84} max event err 2.6 ms  v err 9.4 %, flow on 2960/piece 11.14 (172 s; 175 s elapsed)
+[fourier true] r=1: loss 6.499 {'data': 0.653, 'flow': 5.702, 'guard': 0.143, 'reset': 0.0} theta err % {'mu_s': -2.7, 'mu_k': -4.44} max event err 1.5 ms  v err 8.4 %, flow on 2960/piece 10.98 (174 s; 176 s elapsed)
+[fourier true] r=0: loss 4.246 {'data': 0.638, 'flow': 3.451, 'guard': 0.157, 'reset': 0.0} theta err % {'mu_s': -2.54, 'mu_k': -4.45} max event err 1.8 ms  v err 8.6 %, flow on 2960/piece 11.86 (175 s; 177 s elapsed)
+ v err 73.6 %, flow on 2960/piece 341.6 (42 s; 217 s elapsed)
+ v err 63.6 %, flow on 2960/piece 263.8 (41 s; 217 s elapsed)
+ v err 66.5 %, flow on 2960/piece 282.1 (41 s; 218 s elapsed)
+ v err 60.7 %, flow on 2960/piece 382.9 (46 s; 263 s elapsed)
+ v err 69.4 %, flow on 2960/piece 465.8 (46 s; 263 s elapsed)
+ v err 84.6 %, flow on 2960/piece 597 (45 s; 264 s elapsed)
+[fourier true] best of 3: loss 4.246, theta err % {'mu_s': -2.54, 'mu_k': -4.45}, weights 10494
+[fourier J0] best of 3: loss 0.2184, theta err % {'mu_s': 7.67, 'mu_k': -20.0}, weights 10494
+[fourier J0_256] best of 3: loss 2.127, theta err % {'mu_s': 34.54, 'mu_k': -20.0}, weights 10494

@@ -1,0 +1,20 @@
+[17:23:00] pid 82096 start b1_N2960_r1
+[17:24:12] pid 82096 done  b1_N2960_r1: loss 49.49, rel L2 delta 0.04368, v 0.6636, slips 4, theta {'mu_s': 0.5701, 'mu_k': 0.24} (72 s)
+[17:24:12] pid 82096 start b2_N2960_veps0.001_s0
+[17:27:19] pid 82096 done  b2_N2960_veps0.001_s0: loss 348, rel L2 delta 0.08626, v 0.8496, slips 1, theta {'mu_s': 0.4577, 'mu_k': 0.1045} (187 s)
+[17:27:19] pid 82096 start b2_N2960_veps0.005_s0
+[17:30:12] pid 82096 done  b2_N2960_veps0.005_s0: loss 356.9, rel L2 delta 0.0857, v 0.8674, slips 2, theta {'mu_s': 0.5271, 'mu_k': 0.1044} (173 s)
+[17:30:12] pid 82096 start b1_N576_r0
+[17:30:47] pid 82096 done  b1_N576_r0: loss 58.68, rel L2 delta 0.0479, v 0.7049, slips 4, theta {'mu_s': 0.7977, 'mu_k': 0.24} (34 s)
+[17:30:47] pid 82096 start b1_N576_r1
+[17:31:21] pid 82096 done  b1_N576_r1: loss 39.93, rel L2 delta 0.03683, v 0.6255, slips 4, theta {'mu_s': 0.6902, 'mu_k': 0.24} (35 s)
+[17:31:21] pid 82096 start b2_N576_veps0.001_s0
+[17:32:48] pid 82096 done  b2_N576_veps0.001_s0: loss 350.3, rel L2 delta 0.08724, v 0.8712, slips 1, theta {'mu_s': 0.4544, 'mu_k': 0.1024} (87 s)
+[17:32:48] pid 82096 start b2_N576_veps0.005_s0
+[17:34:23] pid 82096 done  b2_N576_veps0.005_s0: loss 359.7, rel L2 delta 0.09041, v 0.8826, slips 2, theta {'mu_s': 0.5541, 'mu_k': 0.1053} (95 s)
+[17:34:23] pid 82096 start b1_N64_r1
+[17:34:50] pid 82096 done  b1_N64_r1: loss 26.58, rel L2 delta 0.02983, v 0.7519, slips 3, theta {'mu_s': 0.5888, 'mu_k': 0.24} (27 s)
+[17:34:50] pid 82096 start b3_s0
+[17:35:28] pid 82096 done  b3_s0: loss 3.929, rel L2 delta 0.015, v 0.2172, slips 4 (38 s)
+[17:35:28] pid 82096 start b3_s2
+[17:36:08] pid 82096 done  b3_s2: loss 2.633, rel L2 delta 0.01224, v 0.1942, slips 4 (40 s)

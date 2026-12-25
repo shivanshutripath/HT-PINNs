@@ -1,0 +1,225 @@
+{
+ "example": "pin",
+ "what": "simulator at theta* = (0.45, 0.30), delta0 = truth delta(0), v0 = 0, mode S",
+ "environment": {
+  "python": "3.13.2",
+  "numpy": "2.4.3",
+  "scipy": "1.17.1",
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "cpu": "Apple M2",
+  "load_average": [
+   208.21826171875,
+   154.37939453125,
+   102.9755859375
+  ]
+ },
+ "theta": [
+  0.45,
+  0.3
+ ],
+ "delta0": -4.004801345061605e-05,
+ "constants": {
+  "m": 0.05,
+  "k": 2000.0,
+  "c": 2.0,
+  "mg": 0.49050000000000005,
+  "N": 40.0,
+  "L": 0.0195,
+  "dt": 0.00024999999999986144,
+  "n_grid": 5921
+ },
+ "events": [
+  [
+   0.5942621085210594,
+   "breakaway"
+  ],
+  [
+   0.6107414485776052,
+   "arrest"
+  ],
+  [
+   0.8682895954989092,
+   "breakaway"
+  ],
+  [
+   0.8844087961144316,
+   "arrest"
+  ],
+  [
+   1.1366213896240753,
+   "breakaway"
+  ],
+  [
+   1.152740289486717,
+   "arrest"
+  ],
+  [
+   1.404958784799389,
+   "breakaway"
+  ],
+  [
+   1.4135080718708,
+   "exit"
+  ]
+ ],
+ "sequence": "SKSKSKSKR",
+ "reference_events": [
+  [
+   0.5975,
+   "breakaway"
+  ],
+  [
+   0.6145,
+   "arrest"
+  ],
+  [
+   0.884,
+   "breakaway"
+  ],
+  [
+   0.901,
+   "arrest"
+  ],
+  [
+   1.1705,
+   "breakaway"
+  ],
+  [
+   1.1875,
+   "arrest"
+  ],
+  [
+   1.457,
+   "breakaway"
+  ],
+  [
+   1.464,
+   "exit"
+  ]
+ ],
+ "reference_sequence": "SKSKSKSKR",
+ "sequence_correct": true,
+ "event_time_minus_reference_ms": [
+  -3.237891478940602,
+  -3.7585514223948957,
+  -15.710404501090846,
+  -16.59120388556845,
+  -33.878610375924765,
+  -34.75971051328308,
+  -52.04121520061111,
+  -50.491928129200005
+ ],
+ "max_abs_event_time_error_ms": 52.04121520061111,
+ "rel_l2_delta": 0.3186332553960718,
+ "rel_l2_v": 1.5449589234601444,
+ "max_abs_delta_error_um": 13280.102764981293,
+ "rms_delta_error_um": 2028.7467092822662,
+ "mode_agreement_on_grid": 0.9108258740077689,
+ "seconds_per_simulation": {
+  "theta_star_wall": 0.001172985404264182,
+  "theta_star_cpu": 0.001035800000000009,
+  "theta0_wall": 0.001152387505862862,
+  "theta0_cpu": 0.0006124999999999936
+ },
+ "one_phase_ahead_from_mujoco_states": [
+  {
+   "start_t": 0.0,
+   "start_mode": "S",
+   "predicted_t": 0.5942621085210594,
+   "predicted_kind": "breakaway",
+   "reference_t": 0.5975,
+   "reference_kind": "breakaway",
+   "error_ms": -3.237891478940602
+  },
+  {
+   "start_t": 0.5975,
+   "start_mode": "K",
+   "predicted_t": 0.6142252943800885,
+   "predicted_kind": "arrest",
+   "reference_t": 0.6145,
+   "reference_kind": "arrest",
+   "error_ms": -0.2747056199114972
+  },
+  {
+   "start_t": 0.6145,
+   "start_mode": "S",
+   "predicted_t": 0.8815398117561659,
+   "predicted_kind": "breakaway",
+   "reference_t": 0.884,
+   "reference_kind": "breakaway",
+   "error_ms": -2.460188243834094
+  },
+  {
+   "start_t": 0.884,
+   "start_mode": "K",
+   "predicted_t": 0.9007247474555194,
+   "predicted_kind": "arrest",
+   "reference_t": 0.901,
+   "reference_kind": "arrest",
+   "error_ms": -0.27525254448057535
+  },
+  {
+   "start_t": 0.901,
+   "start_mode": "S",
+   "predicted_t": 1.1680627291847399,
+   "predicted_kind": "breakaway",
+   "reference_t": 1.1705,
+   "reference_kind": "breakaway",
+   "error_ms": -2.4372708152602396
+  },
+  {
+   "start_t": 1.1705,
+   "start_mode": "K",
+   "predicted_t": 1.1872249918406115,
+   "predicted_kind": "arrest",
+   "reference_t": 1.1875,
+   "reference_kind": "arrest",
+   "error_ms": -0.2750081593885234
+  },
+  {
+   "start_t": 1.1875,
+   "start_mode": "S",
+   "predicted_t": 1.4545524875666316,
+   "predicted_kind": "breakaway",
+   "reference_t": 1.457,
+   "reference_kind": "breakaway",
+   "error_ms": -2.447512433368493
+  },
+  {
+   "start_t": 1.457,
+   "start_mode": "K",
+   "predicted_t": 1.463904908490353,
+   "predicted_kind": "exit",
+   "reference_t": 1.464,
+   "reference_kind": "exit",
+   "error_ms": -0.09509150964692736
+  }
+ ],
+ "input_hook_speed": {
+  "mean_during_mujoco_stick": 0.01789881765683633,
+  "mean_during_mujoco_slip": 0.03914741306529123,
+  "max_during_mujoco_slip": 0.06256545418627094
+ },
+ "mujoco_creep_first_stick_um": {
+  "delta_minus_rigid_stick_at_first_breakaway": -27.249670008515707,
+  "pin_lift_change": 24.416794656617117
+ },
+ "cost_on_data": {
+  "0": {
+   "simulator_at_theta_star": 1649.7933123582184,
+   "mujoco_truth_noise_floor": 0.24550039691288572,
+   "y1": -3.6904757923281215e-05
+  },
+  "1": {
+   "simulator_at_theta_star": 1649.2527399151897,
+   "mujoco_truth_noise_floor": 0.2550896077435385,
+   "y1": -3.14084086489964e-05
+  },
+  "2": {
+   "simulator_at_theta_star": 1649.1816009885567,
+   "mujoco_truth_noise_floor": 0.2575137535508891,
+   "y1": -3.532167890577772e-05
+  }
+ }
+}

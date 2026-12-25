@@ -1,0 +1,111 @@
+{
+ "task": "ht_J0_256",
+ "n_colloc": 256,
+ "stored_loss": 61.120227512427114,
+ "variant": "colloc256",
+ "J": 0,
+ "c": 0,
+ "restart": 2,
+ "guards": [],
+ "retrained_loss": 61.120227512427114,
+ "retrained_terms": {
+  "data": 35.161256562831156,
+  "flow": 25.958970949595958,
+  "guard": 0.0,
+  "reset": 0.0
+ },
+ "reproduces_stored": true,
+ "extra_evaluations": 10000,
+ "stopped_by_tolerance": false,
+ "loss_after": 22.87755405208594,
+ "terms_after": {
+  "data": 8.990888543645022,
+  "flow": 13.886665508440919,
+  "guard": 0.0,
+  "reset": 0.0
+ },
+ "theta_after": {
+  "mu_s": 0.7941107423383209,
+  "mu_k": 0.24
+ },
+ "theta_rel_err_pct_after": {
+  "mu_s": 76.4690538529602,
+  "mu_k": -20.0
+ },
+ "rel_l2_v_after": 0.4913505493363552,
+ "trace": [
+  {
+   "evaluations": 1000,
+   "loss": 41.0579109045586,
+   "terms": {
+    "data": 24.295161081810278,
+    "flow": 16.762749822748322,
+    "guard": 0.0,
+    "reset": 0.0
+   }
+  },
+  {
+   "evaluations": 2000,
+   "loss": 32.31306088199756,
+   "terms": {
+    "data": 15.071930268981045,
+    "flow": 17.241130613016512,
+    "guard": 0.0,
+    "reset": 0.0
+   }
+  },
+  {
+   "evaluations": 4000,
+   "loss": 27.219107019905238,
+   "terms": {
+    "data": 11.885583053551915,
+    "flow": 15.333523966353324,
+    "guard": 0.0,
+    "reset": 0.0
+   }
+  },
+  {
+   "evaluations": 6000,
+   "loss": 25.35973021796994,
+   "terms": {
+    "data": 10.074856083983136,
+    "flow": 15.284874133986802,
+    "guard": 0.0,
+    "reset": 0.0
+   }
+  },
+  {
+   "evaluations": 8000,
+   "loss": 24.47866963398016,
+   "terms": {
+    "data": 9.308935397499365,
+    "flow": 15.169734236480796,
+    "guard": 0.0,
+    "reset": 0.0
+   }
+  },
+  {
+   "evaluations": 10000,
+   "loss": 22.877815105646615,
+   "terms": {
+    "data": 8.98764674939625,
+    "flow": 13.890168356250365,
+    "guard": 0.0,
+    "reset": 0.0
+   }
+  }
+ ],
+ "cpu_seconds_train": 19.963531999999997,
+ "cpu_seconds_continue": 50.50616199999999,
+ "environment": {
+  "python": "3.13.2",
+  "numpy": "2.4.3",
+  "torch": "2.9.1",
+  "mujoco": "3.14.0",
+  "matplotlib": "3.10.8"
+ },
+ "loss_after_on_576_per_piece": 90.86535577856745,
+ "flow_after_on_576_per_piece": 81.87446723492242,
+ "loss_after_on_2960_per_piece": 74.25844395609212,
+ "flow_after_on_2960_per_piece": 65.2675554124471
+}

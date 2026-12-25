@@ -18,7 +18,7 @@ fit, and logs every switch as an event (breakaway, arrest, exit); engage() switc
 spring on when the hook is on the pin.
 
 The robot program, the FrictionLaw settings and all constants are those of
-pin_experiment.py of the earlier paper (dapinn-hybrid-surrogates/pin_extraction), and
+pin_experiment.py of the earlier paper (../lcss_paper/pin_extraction), and
 pin/scene_pin.xml, pin/device_pin.xml and pin/sim_utils.py are copied from there (only
 two comments of scene_pin.xml changed), so the simulated pull is the same, physics step
 for physics step.
@@ -91,7 +91,7 @@ import sim_utils as su  # noqa: E402  (FrictionLaw, engage, motion profiles; cop
 SCENE = os.path.join(PIN_DIR, "scene_pin.xml")
 DATA = os.path.join(PIN_DIR, "pin_pull.npz")
 SUMMARY = os.path.join(CODE, "results", "pin_sim.json")
-OLD_DATA = os.path.expanduser("~/Dyassembly_robotics/dapinn-hybrid-surrogates/pin_extraction/data/pin.npz")
+OLD_DATA = os.path.join(CODE, "..", "lcss_paper", "pin_extraction", "data", "pin.npz")
 
 # ---------------------------------------------------------------------------
 # Constants and robot program of pin_experiment.py (units: m, kg, s, N)

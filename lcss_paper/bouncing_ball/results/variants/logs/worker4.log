@@ -1,0 +1,19 @@
+[21:19:13] start noise2_s2 (pid 99765): {'kind': 'alg1', 'seed': 2, 'sigma': 0.02, 'K': 50, 'weights': [10.0, 10.0, 10.0], 'init': 'dp'}
+J = 0  flight  restart 0: loss 5.012e+04 (17 s)
+J = 0  flight  restart 1: loss 5.012e+04 (17 s)
+J = 0  flight  restart 2: loss 5.012e+04 (16 s)
+J = 1  flight -impact->   restart 0: loss 2.256e+03 (30 s)
+J = 1  flight -impact->   restart 1: loss 2.256e+03 (30 s)
+J = 1  flight -impact->   restart 2: loss 2.256e+03 (33 s)
+J = 2  flight -impact->  -impact->   restart 0: loss 4.017e+02 (41 s)
+J = 2  flight -impact->  -impact->   restart 1: loss 4.397e+02 (41 s)
+J = 2  flight -impact->  -impact->   restart 2: loss 3.873e+02 (42 s)
+J = 3  flight -impact->  -impact->  -impact->   restart 0: loss 6.446e+01 (55 s)
+J = 3  flight -impact->  -impact->  -impact->   restart 1: loss 6.493e+01 (53 s)
+J = 3  flight -impact->  -impact->  -impact->   restart 2: loss 6.445e+01 (57 s)
+J = 4  flight -impact->  -impact->  -impact->  -impact->   restart 0: loss 2.024e+00 (67 s)
+J = 4  flight -impact->  -impact->  -impact->  -impact->   restart 1: loss 1.205e+00 (44 s)
+J = 4  flight -impact->  -impact->  -impact->  -impact->   restart 2: loss 1.387e+00 (36 s)
+Algorithm 1 stops at J = 4: loss 1.205e+00 < tol 1.0e+01
+[21:28:51] done noise2_s2 in 578 s
+[21:28:51] worker 99765 finished

@@ -1,0 +1,19 @@
+[21:19:13] start noise5_s0 (pid 99763): {'kind': 'alg1', 'seed': 0, 'sigma': 0.05, 'K': 50, 'weights': [10.0, 10.0, 10.0], 'init': 'dp'}
+J = 0  flight  restart 0: loss 9.424e+03 (17 s)
+J = 0  flight  restart 1: loss 9.424e+03 (16 s)
+J = 0  flight  restart 2: loss 9.424e+03 (16 s)
+J = 1  flight -impact->   restart 0: loss 4.054e+02 (29 s)
+J = 1  flight -impact->   restart 1: loss 4.054e+02 (29 s)
+J = 1  flight -impact->   restart 2: loss 4.055e+02 (33 s)
+J = 2  flight -impact->  -impact->   restart 0: loss 7.444e+01 (41 s)
+J = 2  flight -impact->  -impact->   restart 1: loss 6.583e+01 (41 s)
+J = 2  flight -impact->  -impact->   restart 2: loss 7.040e+01 (42 s)
+J = 3  flight -impact->  -impact->  -impact->   restart 0: loss 1.198e+01 (55 s)
+J = 3  flight -impact->  -impact->  -impact->   restart 1: loss 1.131e+01 (53 s)
+J = 3  flight -impact->  -impact->  -impact->   restart 2: loss 2.571e+01 (57 s)
+J = 4  flight -impact->  -impact->  -impact->  -impact->   restart 0: loss 2.125e+00 (67 s)
+J = 4  flight -impact->  -impact->  -impact->  -impact->   restart 1: loss 2.122e+00 (44 s)
+J = 4  flight -impact->  -impact->  -impact->  -impact->   restart 2: loss 3.015e+00 (36 s)
+Algorithm 1 stops at J = 4: loss 2.122e+00 < tol 1.0e+01
+[21:28:50] done noise5_s0 in 578 s
+[21:28:50] worker 99763 finished

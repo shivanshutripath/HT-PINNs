@@ -1,0 +1,41 @@
+BALL
+  paper          J=[4, 4, 4]  e err % 0.020--0.250  max dt ms 0.41--1.81  v % 7.7--13.8  h % 0.26--0.82
+  nominal_rerun  J=[4]  e err % 0.072  max dt ms 1.45  v % 14.6  h % 0.43  loss 1.49
+  noise2         J=[4, 4, 4]  e err % 0.043--0.794  max dt ms 3.02--22.32  v % 16.2--33.7  h % 0.64--3.35  loss 1.06--1.49
+  noise5         J=[4, 3, 4]  e err % 0.984--12.347  max dt ms 29.55--39.94  v % 51.4--101.4  h % 9.23--34.89  loss 2.12--7.01
+  K25            J=[4, 4, 4]  e err % 0.253--0.566  max dt ms 2.97--11.69  v % 17.4--19.9  h % 0.93--1.79  loss 1.13--1.33
+  uniform        J=[4, 4, 4]  e err % 0.027--0.133  max dt ms 1.71--2.44  v % 9.3--19.1  h % 0.52--0.75  loss 1.04--1.45
+  lam1           J=[4]  e err % 0.068  max dt ms 1.29  v % 14.6  h % 0.36  loss 1.03
+  lam100         J=[4]  e err % 2.015  max dt ms 24.94  v % 42.4  h % 6.10  loss 13.11
+  eps range, paper seeds: [1.529394513280109, 113.38179663466504]
+  dp_init_max_err_ms: [51.99287668419256, 44.264089633500035, 37.59140209429712]
+  spurious_best_loss: {'4': 1.4917120529934391, '5': 34.42618184091891, '6': 121.56708650768743}
+  constraints: {'max_abs_guard_mm': 2.775392566212287, 'max_abs_reset_h_mm': 0.05604658216218361, 'max_abs_reset_v_mm_s': 0.3361309227440934, 'min_h_mm': -2.8068536373867525, 'flow_rms_rel_time_weighted': [0.189576900911632, 0.11133822714801452], 'e_inside_bounds': True}
+PIN
+  paper        K=1481 J=8 ok=True mu_s 0.4495 (-0.11%) mu_k 0.3052 (+1.74%) dtau 1.121101479887976 ms  v 7.5%  delta 1.06%  loss 4.05  eps [4.051918070526005, 15.348302674248282]  train s 2593
+  seed0        K=1481 J=8 ok=True mu_s 0.4466 (-0.76%) mu_k 0.3060 (+2.01%) dtau 0.8845464870073094 ms  v 6.3%  delta 1.02%  loss 3.76  eps [3.7564694527432096, 14.806979688973827]  train s 3253
+  seed1        K=1481 J=8 ok=True mu_s 0.4438 (-1.37%) mu_k 0.3070 (+2.34%) dtau 0.7704294350545648 ms  v 6.5%  delta 1.04%  loss 4.13  eps [4.134139749378086, 14.52496613486364]  train s 2938
+  seed2        K=1481 J=8 ok=True mu_s 0.4426 (-1.64%) mu_k 0.3046 (+1.53%) dtau 1.0159155039208834 ms  v 7.9%  delta 1.11%  loss 4.66  eps [4.663050057936241, 60.62970360031029]  train s 3354
+  noise50      K=1481 J=8 ok=True mu_s 0.4344 (-3.47%) mu_k 0.3082 (+2.73%) dtau 4.594023164565808 ms  v 17.4%  delta 2.18%  loss 8.63  eps [8.632566215132938, 19.926265182846397]  train s 3672
+  noise100     K=1481 J=0 ok=False mu_s 0.7410 (+64.67%) mu_k 0.2400 (-20.00%) dtau None ms  v 73.1%  delta 7.84%  loss 9.39  eps [9.387658724843208, inf]  train s 3754
+  rate250      K=371 J=8 ok=True mu_s 0.4454 (-1.02%) mu_k 0.3071 (+2.38%) dtau 0.7994836440134989 ms  v 6.7%  delta 1.05%  loss 4.20  eps [4.202147809334851, 23.60870447685585]  train s 3074
+  rate100      K=149 J=0 ok=False mu_s 0.7943 (+76.51%) mu_k 0.2400 (-20.00%) dtau None ms  v 71.6%  delta 5.57%  loss 46.01  eps [46.00746897323293, inf]  train s 2490
+  colloc256    K=1481 J=8 ok=True mu_s 0.4456 (-0.99%) mu_k 0.3062 (+2.08%) dtau 0.9109373603407578 ms  v 6.6%  delta 1.05%  loss 4.10  eps [4.102682156079004, 14.69230380621407]  train s 3562
+  lam0.1       K=1481 J=8 ok=True mu_s 0.4470 (-0.66%) mu_k 0.3053 (+1.75%) dtau 1.0447148199788092 ms  v 6.1%  delta 0.77%  loss 1.42  eps None  train s 533
+  lam10        K=1481 J=8 ok=True mu_s 0.3991 (-11.31%) mu_k 0.3209 (+6.96%) dtau 13.59753686558085 ms  v 43.3%  delta 7.40%  loss 189.78  eps None  train s 535
+  uniform      K=1481 J=8 ok=True mu_s 0.4243 (-5.72%) mu_k 0.3722 (+24.08%) dtau 289.7369382396076 ms  v 34.8%  delta 4.08%  loss 57.12  eps None  train s 384
+  J10          K=1481 J=10 ok=False mu_s 0.3872 (-13.95%) mu_k 0.3367 (+12.22%) dtau None ms  v 46.1%  delta 8.06%  loss 189.41  eps None  train s 149
+  nominal_diag K=1481 J=8 ok=True mu_s 0.4466 (-0.76%) mu_k 0.3060 (+2.01%) dtau 0.8845464870073094 ms  v 6.3%  delta 1.02%  loss 3.76  eps None  train s 55
+SHOOTING
+  ball {'seed': 0, 'local': {'e': 0.8000273494879946, 'e_rel_error_pct': 0.0034186859993179386, 'impacts': 4, 'max_impact_time_error_ms': 1.2241409144140292, 'rel_l2_v': 0.14636055096808068, 'n_sim': 48, 'wall_s': 0.011443999828770757, 'cpu_s': 0.010951000000000155}, 'multistart_all_converged': 15}
+  ball {'seed': 1, 'local': {'e': 0.7999550902405109, 'e_rel_error_pct': 0.005613719936140016, 'impacts': 4, 'max_impact_time_error_ms': 1.3782121959304838, 'rel_l2_v': 0.07889348712396844, 'n_sim': 48, 'wall_s': 0.01688300003297627, 'cpu_s': 0.011706000000000216}, 'multistart_all_converged': 15}
+  ball {'seed': 2, 'local': {'e': 0.7999300155442735, 'e_rel_error_pct': 0.008748056965823814, 'impacts': 4, 'max_impact_time_error_ms': 1.863434483791948, 'rel_l2_v': 0.123273830704354, 'n_sim': 52, 'wall_s': 0.016974792117252946, 'cpu_s': 0.016510999999999942}, 'multistart_all_converged': 15}
+  pin  {'seed': 0, 'method': 'least_squares_local', 'mu_s': 0.44412148285180925, 'mu_k': 0.3331147348331941, 'n_events': 10, 'sequence_correct': False, 'max_event_time_error_ms': None, 'cost': 672.2145587284612, 'rel_l2_delta': 0.20334484295917962, 'rel_l2_v': 0.7114283224989771, 'n_sim': 722, 'wall_s': 1.5334844999015331, 'cpu_s': 0.7143899999999999}
+  pin  {'seed': 0, 'method': 'nelder_mead_local', 'mu_s': 0.42851250126568774, 'mu_k': 0.3380142780334663, 'n_events': 12, 'sequence_correct': False, 'max_event_time_error_ms': None, 'cost': 643.942361875919, 'rel_l2_delta': 0.1991321460396927, 'rel_l2_v': 0.6762103537734455, 'n_sim': 405, 'wall_s': 0.7985570831224322, 'cpu_s': 0.43042199999999964}
+  pin  {'seed': 0, 'method': 'grid_then_least_squares', 'mu_s': 0.4519391172000988, 'mu_k': 0.29963602737260975, 'n_events': 8, 'sequence_correct': True, 'max_event_time_error_ms': 0.41529568649822934, 'cost': 0.264082678782383, 'rel_l2_delta': 0.0011809054460053736, 'rel_l2_v': 0.028769698241797193, 'n_sim': 3215, 'wall_s': 11.439310458023101, 'cpu_s': 7.910408}
+  pin  {'seed': 1, 'method': 'least_squares_local', 'mu_s': 0.4440904818149371, 'mu_k': 0.3330820481557198, 'n_events': 10, 'sequence_correct': False, 'max_event_time_error_ms': None, 'cost': 672.0130569552333, 'rel_l2_delta': 0.20334490405572606, 'rel_l2_v': 0.7113092761168357, 'n_sim': 429, 'wall_s': 0.5691636658739299, 'cpu_s': 0.39772300000000094}
+  pin  {'seed': 1, 'method': 'nelder_mead_local', 'mu_s': 0.4284986039389592, 'mu_k': 0.3380117939819647, 'n_events': 12, 'sequence_correct': False, 'max_event_time_error_ms': None, 'cost': 643.7366884229151, 'rel_l2_delta': 0.19913204185174213, 'rel_l2_v': 0.6746923204516606, 'n_sim': 426, 'wall_s': 0.7298368329647928, 'cpu_s': 0.4257270000000002}
+  pin  {'seed': 1, 'method': 'grid_then_least_squares', 'mu_s': 0.4519027638682779, 'mu_k': 0.29962558195491307, 'n_events': 8, 'sequence_correct': True, 'max_event_time_error_ms': 0.39694040833804234, 'cost': 0.27403748322022525, 'rel_l2_delta': 0.0011970673608385045, 'rel_l2_v': 0.027465713302692193, 'n_sim': 3289, 'wall_s': 11.633492541033775, 'cpu_s': 7.932559000000001}
+  pin  {'seed': 2, 'method': 'least_squares_local', 'mu_s': 0.44406364648748553, 'mu_k': 0.3330555196975098, 'n_events': 10, 'sequence_correct': False, 'max_event_time_error_ms': None, 'cost': 670.5661862489693, 'rel_l2_delta': 0.20334494805955136, 'rel_l2_v': 0.7113509051985891, 'n_sim': 559, 'wall_s': 0.7876336250919849, 'cpu_s': 0.49629199999999685}
+  pin  {'seed': 2, 'method': 'nelder_mead_local', 'mu_s': 0.4284855225961336, 'mu_k': 0.3380022096781366, 'n_events': 12, 'sequence_correct': False, 'max_event_time_error_ms': None, 'cost': 643.1589925138991, 'rel_l2_delta': 0.19913218698314034, 'rel_l2_v': 0.6743922036594012, 'n_sim': 451, 'wall_s': 0.5490197502076626, 'cpu_s': 0.42170099999999877}
+  pin  {'seed': 2, 'method': 'grid_then_least_squares', 'mu_s': 0.4518805267146431, 'mu_k': 0.29956009027671043, 'n_events': 8, 'sequence_correct': True, 'max_event_time_error_ms': 0.4274915337916241, 'cost': 0.28025566374777733, 'rel_l2_delta': 0.0012048544440717436, 'rel_l2_v': 0.028995339435590017, 'n_sim': 3220, 'wall_s': 11.170113834086806, 'cpu_s': 7.670949}

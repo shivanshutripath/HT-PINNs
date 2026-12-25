@@ -1,0 +1,120 @@
+{
+ "task": "one_fixed_warm",
+ "n_colloc": 64,
+ "stored_loss": 123.90315923756133,
+ "variant": "onenet diag fixed_warm",
+ "J": 8,
+ "c": 1,
+ "restart": 1,
+ "guards": [
+  "breakaway",
+  "arrest",
+  "breakaway",
+  "arrest",
+  "breakaway",
+  "arrest",
+  "breakaway",
+  "exit"
+ ],
+ "retrained_loss": 123.90315923756133,
+ "retrained_terms": {
+  "data": 38.78349303606941,
+  "flow": 73.08023540408851,
+  "guard": 12.039430797403394,
+  "reset": 0.0
+ },
+ "reproduces_stored": true,
+ "extra_evaluations": 10000,
+ "stopped_by_tolerance": false,
+ "loss_after": 16.054659501075665,
+ "terms_after": {
+  "data": 0.987645869276822,
+  "flow": 14.62838410666464,
+  "guard": 0.4386295251342041,
+  "reset": 0.0
+ },
+ "theta_after": {
+  "mu_s": 0.43557084179618427,
+  "mu_k": 0.29945916195090055
+ },
+ "theta_rel_err_pct_after": {
+  "mu_s": -3.206479600847942,
+  "mu_k": -0.18027934969981158
+ },
+ "rel_l2_v_after": 0.10485080134062605,
+ "trace": [
+  {
+   "evaluations": 1000,
+   "loss": 73.70495025019689,
+   "terms": {
+    "data": 18.5668607785874,
+    "flow": 49.385183341390515,
+    "guard": 5.7529061302189755,
+    "reset": 0.0
+   }
+  },
+  {
+   "evaluations": 2000,
+   "loss": 38.82777659358689,
+   "terms": {
+    "data": 6.018942224942069,
+    "flow": 31.532188265687413,
+    "guard": 1.2766461029574108,
+    "reset": 0.0
+   }
+  },
+  {
+   "evaluations": 4000,
+   "loss": 20.24970433905323,
+   "terms": {
+    "data": 1.5274658775335093,
+    "flow": 18.02953328659578,
+    "guard": 0.6927051749239455,
+    "reset": 0.0
+   }
+  },
+  {
+   "evaluations": 6000,
+   "loss": 16.97935111354575,
+   "terms": {
+    "data": 1.0477347741985639,
+    "flow": 15.385286481355994,
+    "guard": 0.5463298579911923,
+    "reset": 0.0
+   }
+  },
+  {
+   "evaluations": 8000,
+   "loss": 16.364922275015847,
+   "terms": {
+    "data": 0.9931748598787362,
+    "flow": 14.896588596048963,
+    "guard": 0.47515881908814805,
+    "reset": 0.0
+   }
+  },
+  {
+   "evaluations": 10000,
+   "loss": 16.054724840327847,
+   "terms": {
+    "data": 0.98672259755286,
+    "flow": 14.629020517307794,
+    "guard": 0.4389817254671927,
+    "reset": 0.0
+   }
+  }
+ ],
+ "cpu_seconds_train": 253.726666,
+ "cpu_seconds_continue": 252.09388599999997,
+ "environment": {
+  "python": "3.13.2",
+  "numpy": "2.4.3",
+  "torch": "2.9.1",
+  "mujoco": "3.14.0",
+  "matplotlib": "3.10.8"
+ },
+ "loss_after_on_576_per_piece": 16.924336622584292,
+ "flow_after_on_576_per_piece": 15.54705158272303,
+ "loss_after_on_2960_per_piece": 16.936795255106862,
+ "flow_after_on_2960_per_piece": 15.559519976197178
+}
